@@ -208,7 +208,7 @@ def _seed_demo_data_if_empty():
         Deal(id=f'dl-{_secrets.token_hex(6)}', title='Оптовая поставка «Ресторан Плюс»', city_id='c-barnaul', manager_id='e-horiki', amount=450000, stage='negotiation', probability=60, created_at=today.isoformat(), comment='Ждут финальное предложение'),
         Deal(id=f'dl-{_secrets.token_hex(6)}', title='Розничный контракт «Кафе Восток»', city_id='c-ekb', manager_id='e-andrey', amount=180000, stage='proposal', probability=40, created_at=today.isoformat(), comment='Отправили КП'),
         Deal(id=f'dl-{_secrets.token_hex(6)}', title='Оптовая поставка «Магазин №5»', city_id='c-barnaul', manager_id='e-horiki', amount=720000, stage='closed_won', probability=100, created_at=(today - timedelta(days=15)).isoformat(), comment='Оплачено'),
-        Deal(id=f'dl-{_secrets.token_hex(6)}', title:'Поставка для «Кафе Экб»', city_id='c-ekb', manager_id='e-andrey', amount=310000, stage='lead', probability=10, created_at=today.isoformat(), comment='Первичный контакт'),
+        Deal(id=f'dl-{_secrets.token_hex(6)}', title='Поставка для Кафе Экб', city_id='c-ekb', manager_id='e-andrey', amount=310000, stage='lead', probability=10, created_at=today.isoformat(), comment='Первичный контакт'),
         Deal(id=f'dl-{_secrets.token_hex(6)}', title='Корпоративный заказ «ОмскХлеб»', city_id='c-omsk', manager_id='e-dmitry', amount=550000, stage='negotiation', probability=50, created_at=(today - timedelta(days=5)).isoformat(), comment='Согласование условий'),
     ]
     for d in deals:
