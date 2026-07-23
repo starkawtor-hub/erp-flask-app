@@ -112,7 +112,9 @@ function attachActionHandlers(){
   document.querySelectorAll('[data-action]').forEach(btn=>{
     btn.addEventListener('click', ()=>{
       const {action, entity, id, target} = btn.dataset;
-      ACTIONS[entity] && ACTIONS[entity][action] && ACTIONS[entity][action](id, target);
+      // Support both singular and plural entity names
+      const handler = ACTIONS[entity] || ACTIONS[entity + 's'] || ACTIONS[entity.slice(0, -1)];
+      if(handler && handler[action]) handler[action](id, target);
     });
   });
   document.querySelectorAll('[data-filter]').forEach(el=>{
