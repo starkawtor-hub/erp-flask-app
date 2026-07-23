@@ -2,37 +2,236 @@
    ЗАДАЧИ
 ========================================================= */
 let taskFilterStatus='all',taskFilterCity='',taskFilterPoint='',taskFilterDueToday=false,taskFilterType='',taskView='list',taskCalendarMonth=currentMonth();
-function checkReminders(){if(!db.reminders)db.reminders=[];const today=todayISO();db.reminders.forEach(r=>{if(r.done||r.fired)return;if(r.date<=today){r.fired=true;notify(['director','citydir','retailhead'],`⏰ Напоминание: ${r.text} (для: ${r.employeeId?empName(r.employeeId):'все'})`);}});}
-RENDERERS.tasks=function(){
-  checkReminders();const statuses=['Новая','Принята','В работе','Выполнена','Просрочена','Отменена','Требует проверки','Возвращена на доработку'];let base=db.tasks.slice().sort((a,b)=>a.due<b.due?-1:1);
-  if(taskFilterCity)base=base.filter(t=>t.cityId===taskFilterCity||(t.cityIds||[]).includes(taskFilterCity));
-  if(taskFilterPoint)base=base.filter(t=>taskPoints(t).includes(taskFilterPoint));
-  if(taskFilterDueToday)base=base.filter(t=>t.due===todayISO());
-  if(taskFilterType)base=base.filter(t=>(t.taskType||'Задача')===taskFilterType);
-  base.forEach(t=>{if(t.due&&t.due<todayISO()&&!['Выполнена','Отменена','Просрочена'].includes(t.status))t.status='Просрочена';});
-  const counts={all:base.length};statuses.forEach(st=>counts[st]=base.filter(t=>t.status===st).length);
-  const list=taskFilterStatus==='all'?base:base.filter(t=>t.status===taskFilterStatus);
-  const pointOpts=taskFilterCity?pointOptions(taskFilterCity):pointOptions();
-  const viewTabs=`<div class="pillrow" style="margin-bottom:10px;"><div class="pill ${taskView==='list'?'active':''}" data-filter="task-view" data-val="list">Список</div><div class="pill ${taskView==='calendar'?'active':''}" data-filter="task-view" data-val="calendar">Календарь</div></div>`;
-  if(taskView==='calendar')return renderTaskCalendar(base);
+
+function checkReminders(){
   if(!db.reminders)db.reminders=[];
-  const myReminders=db.reminders.filter(r=>!r.done&&(currentUser?.isAdmin||r.employeeId===currentUser?.employeeId||!r.employeeId));
-  const remindersHtml=myReminders.length?`<div class="panel" style="border-left:3px solid var(--accent);"><div class="panel-head"><h2 style="font-size:1rem;">⏰ Напоминания</h2><div class="tools"><button class="btn small primary" data-action="add-reminder" data-entity="tasks">+ Напоминание</button></div></div><div class="table-wrap"><table><tr><th>Дата</th><th>Текст</th><th>Для кого</th><th></th></tr>${myReminders.slice(0,10).map(r=>`<tr style="${r.fired?'opacity:.6;':''}"><td style="white-space:nowrap;">${r.date}</td><td>${r.text}</td><td>${r.employeeId?empName(r.employeeId):'Все'}</td><td><button class="btn small danger" data-action="done-reminder" data-entity="tasks" data-id="${r.id}">✓ Готово</button></td></tr>`).join('')}</table></div></div>`:'';
-  return `<div class="panel"><div class="panel-head"><h2>${empBackTo?`<button class="btn ghost small" data-action="back-to-emp" data-entity="tasks" style="margin-right:8px;">← Назад к сотруднику</button>`:''}Задачи и напоминания</h2><div class="tools">${viewTabs}${canManageTasks()?`<select data-filter="task-city"><option value="">Все города</option>${db.cities.map(c=>`<option value="${c.id}" ${c.id===taskFilterCity?'selected':''}>${c.name}</option>`).join('')}</select><select data-filter="task-point"><option value="">Все точки/отделы</option>${pointOpts.map(p=>`<option value="${p.value}" ${p.value===taskFilterPoint?'selected':''}>${p.label}</option>`).join('')}</select>`:''}<select data-filter="task-type"><option value="">Все типы</option><option value="Задача" ${taskFilterType==='Задача'?'selected':''}>Задача</option><option value="Передача смены" ${taskFilterType==='Передача смены'?'selected':''}>Передача смены</option></select><label style="display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--muted);"><input type="checkbox" data-filter="task-due-today" ${taskFilterDueToday?'checked':''}/> только на сегодня</label>${canCreateTasks()?'<button class="btn primary" data-action="add" data-entity="task">+ Новая задача</button>':''}</div></div>${remindersHtml}<div class="pillrow"><div class="pill ${taskFilterStatus==='all'?'active':''}" data-filter="task-status" data-val="all">Все (${counts.all})</div>${statuses.map(st=>`<div class="pill ${taskFilterStatus===st?'active':''}" data-filter="task-status" data-val="${st}">${st} (${counts[st]})</div>`).join('')}</div><div class="table-wrap"><table><tr><th>Задача</th><th>Ответственный</th><th>Исполнители</th><th>Точки/отделы</th><th>Срок</th><th>Статус</th><th>Действия</th></tr>${list.map(t=>{const editable=canManageTasks();const actionable=editable||ownTask(t);const dueLabel=t.dueFrom?`${t.dueFrom} → ${t.due}`:t.due;const attachCount=(t.attachments||[]).length;const typeBadge=t.taskType==='Передача смены'?'<span class="badge" style="border-color:var(--accent);color:var(--accent);font-size:.7rem;">Передача</span> ':';return `<tr class="${isOverdue(t.due,t.status,['Выполнена','Отменена','Просрочена'])?'pace-row-bad':''}"><td class="wrap">${typeBadge}<b>${t.title}</b>${t.comment?`<div class="sub">${t.comment}</div>`:''}<div class="sub">${t.priority||'Средний'} приоритет${attachCount?' · 📎 '+attachCount:''}</div></td><td>${t.responsibleId?empName(t.responsibleId):'—'}</td><td class="wrap">${namesByIds(taskAssignees(t),empName)}</td><td class="wrap">${namesByIds(taskPoints(t),pointName)}</td><td>${dueLabel}</td><td>${taskBadge(t)}</td><td>${actionable?`<div style="display:flex;gap:5px;flex-wrap:wrap">${!['В работе','Выполнена','Просрочена'].includes(t.status)?`<button class="btn small" data-action="status" data-entity="task" data-id="${t.id}|В работу">В работу</button>`:''}${!['Выполнена','Просрочена','Отменена'].includes(t.status)?`<button class="btn small primary" data-action="status" data-entity="task" data-id="${t.id}|Выполнена">Выполнено</button><button class="btn small" data-action="postpone" data-entity="task" data-id="${t.id}">Отложить</button>`:''}${editable?`<button class="btn small" data-action="edit" data-entity="task" data-id="${t.id}">Изменить</button><button class="btn small danger" data-action="delete" data-entity="task" data-id="${t.id}">Удалить</button>`:''}</div>`:'Только просмотр'}</td></tr>`;}).join('')||'<tr><td colspan="7" class="empty">Задач нет</td></tr>'}</table></div></div>${renderHandoffPanel()}`;
-};
-function renderTaskCalendar(tasks){
-  const mk=taskCalendarMonth;const[y,m]=mk.split('-').map(Number);const dim=daysInMonth(mk);const today=todayISO();const WK=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'];const firstDay=new Date(y,m-1,1).getDay();const startOffset=(firstDay+6)%7;
-  const tasksByDay={};tasks.forEach(t=>{if(t.due&&t.due.startsWith(mk)){const day=parseInt(t.due.slice(8,10));if(!tasksByDay[day])tasksByDay[day]=[];tasksByDay[day].push(t);}});
-  let cells='';for(let i=0;i<startOffset;i++)cells+='<td style="background:#f9fafb;"></td>';
-  for(let d=1;d<=dim;d++){const iso=mk+'-'+String(d).padStart(2,'0');const dayTasks=tasksByDay[d]||[];const isToday=iso===today;cells+=`<td style="vertical-align:top;padding:4px;min-height:60px;border:1px solid var(--border);${isToday?'background:#eef4ff;':''}"><div style="font-size:.78rem;font-weight:${isToday?'700':'400'};color:${isToday?'var(--accent)':'var(--muted)'};margin-bottom:2px;">${d}</div>${dayTasks.slice(0,3).map(t=>`<div style="font-size:.68rem;padding:1px 4px;border-radius:3px;margin-bottom:1px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:${t.status==='Просрочена'?'var(--bad-bg)':t.status==='Выполнена'?'var(--good-bg)':'#eef1f6'};color:${t.status==='Просрочена'?'var(--bad)':t.status==='Выполнена'?'var(--good)':'var(--text)'};">${t.title}</div>`).join('')}${dayTasks.length>3?`<div style="font-size:.65rem;color:var(--muted);">+${dayTasks.length-3}</div>`:''}</td>`;if((startOffset+d)%7===0)cells+='</tr><tr>';}
-  return `<div class="panel"><div class="panel-head"><h2>Календарь задач</h2><div class="tools"><button class="btn small" data-action="cal-prev" data-entity="tasks">←</button><input type="month" value="${mk}" data-filter="task-cal-month"/><button class="btn small" data-action="cal-next" data-entity="tasks">→</button></div></div><div class="table-wrap"><table style="table-layout:fixed;"><tr>${WK.map(d=>`<th style="text-align:center;font-size:.78rem;">${d}</th>`).join('')}</tr><tr>${cells}</tr></table></div></div>`;
+  const today=todayISO();
+  db.reminders.forEach(r=>{
+    if(r.done||r.fired)return;
+    if(r.date<=today){
+      r.fired=true;
+      notify(['director','citydir','retailhead'], '\u23F0 \u041D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0435: '+r.text+' (\u0434\u043B\u044F: '+(r.employeeId?empName(r.employeeId):'\u0432\u0441\u0435')+')');
+    }
+  });
 }
-FILTER_HANDLERS['task-status']=(el)=>{taskFilterStatus=el.dataset.val;render();};
-FILTER_HANDLERS['task-city']=(el)=>{taskFilterCity=el.value;taskFilterPoint='';render();};
-FILTER_HANDLERS['task-point']=(el)=>{taskFilterPoint=el.value;render();};
-FILTER_HANDLERS['task-due-today']=(el)=>{taskFilterDueToday=el.checked;render();};
-FILTER_HANDLERS['task-type']=(el)=>{taskFilterType=el.value;render();};
-FILTER_HANDLERS['task-view']=(el)=>{taskView=el.dataset.val;render();};
-FILTER_HANDLERS['task-cal-month']=(el)=>{taskCalendarMonth=el.value;render();};
-document.addEventListener('click',e=>{const pill=e.target.closest('.pill[data-filter="task-status"]');if(pill)FILTER_HANDLERS['task-status'](pill);});
-ACTIONS.task={'back-to-emp'(){if(empBackTo){empDetailId=empBackTo;empDetailTab='overview';empBackTo=null;currentTab='employees';render();}},add(){if(canCreateTasks())taskForm(null);},edit(id){if(canManageTasks())taskForm(db.tasks.find(x=>x.id===id));},delete(id){if(!canManageTasks())return;openConfirm('Удалить задачу?',()=>mutate(()=>db.tasks=db.tasks.filter(t=>t.id!==id)));},status(cid){const[id,status]=cid.split('|');const t=db.tasks.find(x=>x.id===id);if(!t||(!canManageTasks()&&!ownTask(t)))return;const actualStatus=status==='В работу'?'В работе':status;mutate(()=>{t.status=actualStatus;if(actualStatus==='В работе'&&!t.startedAt)t.startedAt=new Date().toISOString();if(actualStatus==='Выполнена')t.completedAt=new Date().toISOString();if(actualStatus==='Принята')t.acceptedAt=new Date().toISOString();if(actualStatus==='Требует проверки')t.reviewAt=new Date().toISOString();if(actualStatus==='Возвращена на доработку')t.returnedAt=new Date().toISOString();if(!db.notifications)db.notifications=[];if(actualStatus==='Выполнена'&&t.responsibleId){notify(['director','citydir'],`Задача "${t.title}" выполнена ${empName(currentUser?.employeeId)||currentUser?.displayName}`);}});},postpone(id){const t=db.tasks.find(x=>x.id===id);if(!t||(!canManageTasks()&&!ownTask(t)))return;openForm('Отложить задачу',[{name:'due',label:'Новый срок',type:'date',required:true},{name:'comment',label:'Причина / комментарий',type:'textarea'}],{due:t.due,comment:t.comment||''},v=>mutate(()=>{t.due=v.due;t.comment=v.comment;t.status='Отложена';t.postponedAt=new Date().toISOString();}));},'add-reminder'(){openForm('Новое напоминание',[{name:'date',label:'Дата напоминания',type:'date',required:true},{name:'text',label:'Текст напоминания',required:true},{name:'employeeId',label:'Для кого',type:'select',options:employeeOptionsWithEmpty}],{date:todayISO()},v=>{mutate(()=>{if(!db.reminders)db.reminders=[];db.reminders.push({id:uid('rm'),date:v.date,text:v.text,employeeId:v.employeeId||null,done:false,fired:false,createdAt:new Date().toISOString()});});});},'done-reminder'(id){mutate(()=>{const r=db.reminders.find(x=>x.id===id);if(r)r.done=true;});},'cal-prev'(){const[y,m]=taskCalendarMonth.split('-').map(Number);const pm=new Date(y,m-2,1);taskCalendarMonth=pm.getFullYear()+'-'+String(pm.getMonth()+1).padStart(2,'0');render();},'cal-next'(){const[y,m]=taskCalendarMonth.split('-').map(Number);const nm=new Date(y,m,1);taskCalendarMonth=nm.getFullYear()+'-'+String(nm.getMonth()+1).padStart(2,'0');render();}};
+
+RENDERERS.tasks = function(){
+  checkReminders();
+  var statuses = ['\u041D\u043E\u0432\u0430\u044F','\u041F\u0440\u0438\u043D\u044F\u0442\u0430','\u0412 \u0440\u0430\u0431\u043E\u0442\u0435','\u0412\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0430','\u041F\u0440\u043E\u0441\u0440\u043E\u0447\u0435\u043D\u0430','\u041E\u0442\u043C\u0435\u043D\u0435\u043D\u0430','\u0422\u0440\u0435\u0431\u0443\u0435\u0442 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0438','\u0412\u043E\u0437\u0432\u0440\u0430\u0449\u0435\u043D\u0430 \u043D\u0430 \u0434\u043E\u0440\u0430\u0431\u043E\u0442\u043A\u0443'];
+  var base = db.tasks.slice().sort(function(a,b){ return a.due < b.due ? -1 : 1; });
+
+  if(taskFilterCity) base = base.filter(function(t){ return t.cityId===taskFilterCity || (t.cityIds||[]).indexOf(taskFilterCity)!==-1; });
+  if(taskFilterPoint) base = base.filter(function(t){ return taskPoints(t).indexOf(taskFilterPoint)!==-1; });
+  if(taskFilterDueToday) base = base.filter(function(t){ return t.due===todayISO(); });
+  if(taskFilterType) base = base.filter(function(t){ return (t.taskType||'\u0417\u0430\u0434\u0430\u0447\u0430')===taskFilterType; });
+
+  base.forEach(function(t){
+    if(t.due && t.due < todayISO() && ['\u041D\u043E\u0432\u0430\u044F','\u041F\u0440\u0438\u043D\u044F\u0442\u0430','\u0412 \u0440\u0430\u0431\u043E\u0442\u0435'].indexOf(t.status)===-1){
+      t.status = '\u041F\u0440\u043E\u0441\u0440\u043E\u0447\u0435\u043D\u0430';
+    }
+  });
+
+  var counts = {all: base.length};
+  statuses.forEach(function(st){ counts[st] = base.filter(function(t){ return t.status===st; }).length; });
+
+  var list = taskFilterStatus==='all' ? base : base.filter(function(t){ return t.status===taskFilterStatus; });
+  var pointOpts = taskFilterCity ? pointOptions(taskFilterCity) : pointOptions();
+
+  var viewTabs = '<div class="pillrow" style="margin-bottom:10px;">';
+  viewTabs += '<div class="pill '+(taskView==='list'?'active':'')+'" data-filter="task-view" data-val="list">\u0421\u043F\u0438\u0441\u043E\u043A</div>';
+  viewTabs += '<div class="pill '+(taskView==='calendar'?'active':'')+'" data-filter="task-view" data-val="calendar">\u041A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u044C</div>';
+  viewTabs += '</div>';
+
+  if(taskView==='calendar') return renderTaskCalendar(base);
+
+  if(!db.reminders) db.reminders=[];
+  var myReminders = db.reminders.filter(function(r){
+    return !r.done && (currentUser?.isAdmin || r.employeeId===currentUser?.employeeId || !r.employeeId);
+  });
+
+  var remindersHtml = '';
+  if(myReminders.length){
+    remindersHtml = '<div class="panel" style="border-left:3px solid var(--accent);">';
+    remindersHtml += '<div class="panel-head"><h2 style="font-size:1rem;">\u23F0 \u041D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u044F</h2>';
+    remindersHtml += '<div class="tools"><button class="btn small primary" data-action="add-reminder" data-entity="tasks">+ \u041D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0435</button></div></div>';
+    remindersHtml += '<div class="table-wrap"><table><tr><th>\u0414\u0430\u0442\u0430</th><th>\u0422\u0435\u043A\u0441\u0442</th><th>\u0414\u043B\u044F \u043A\u043E\u0433\u043E</th><th></th></tr>';
+    myReminders.slice(0,10).forEach(function(r){
+      remindersHtml += '<tr style="'+(r.fired?'opacity:.6;':'')+'">';
+      remindersHtml += '<td style="white-space:nowrap;">'+r.date+'</td>';
+      remindersHtml += '<td>'+r.text+'</td>';
+      remindersHtml += '<td>'+(r.employeeId?empName(r.employeeId):'\u0412\u0441\u0435')+'</td>';
+      remindersHtml += '<td><button class="btn small danger" data-action="done-reminder" data-entity="tasks" data-id="'+r.id+'">\u2713 \u0413\u043E\u0442\u043E\u0432\u043E</button></td></tr>';
+    });
+    remindersHtml += '</table></div></div>';
+  }
+
+  var html = '<div class="panel"><div class="panel-head"><h2>\u0417\u0430\u0434\u0430\u0447\u0438 \u0438 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u044F</h2>';
+  html += '<div class="tools">' + viewTabs;
+  if(canManageTasks()){
+    html += '<select data-filter="task-city"><option value="">\u0412\u0441\u0435 \u0433\u043E\u0440\u043E\u0434\u0430</option>';
+    db.cities.forEach(function(c){ html += '<option value="'+c.id+'" '+(c.id===taskFilterCity?'selected':'')+'>'+c.name+'</option>'; });
+    html += '</select>';
+  }
+  html += '<select data-filter="task-type"><option value="">\u0412\u0441\u0435 \u0442\u0438\u043F\u044B</option>';
+  html += '<option value="\u0417\u0430\u0434\u0430\u0447\u0430" '+(taskFilterType==='\u0417\u0430\u0434\u0430\u0447\u0430'?'selected':'')+'>\u0417\u0430\u0434\u0430\u0447\u0430</option>';
+  html += '</select>';
+  if(canCreateTasks()){
+    html += '<button class="btn primary" data-action="add" data-entity="task">+ \u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430</button>';
+  }
+  html += '</div></div>' + remindersHtml;
+
+  html += '<div class="pillrow"><div class="pill '+(taskFilterStatus==='all'?'active':'')+'" data-filter="task-status" data-val="all">\u0412\u0441\u0435 ('+counts.all+')</div>';
+  statuses.forEach(function(st){
+    html += '<div class="pill '+(taskFilterStatus===st?'active':'')+'" data-filter="task-status" data-val="'+st+'">'+st+' ('+counts[st]+')</div>';
+  });
+  html += '</div>';
+
+  html += '<div class="table-wrap"><table><tr><th>\u0417\u0430\u0434\u0430\u0447\u0430</th><th>\u0421\u0440\u043E\u043A</th><th>\u0421\u0442\u0430\u0442\u0443\u0441</th><th>\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u044F</th></tr>';
+
+  if(list.length === 0){
+    html += '<tr><td colspan="4" class="empty">\u0417\u0430\u0434\u0430\u0447 \u043D\u0435\u0442</td></tr>';
+  } else {
+    list.forEach(function(t){
+      var editable = canManageTasks();
+      html += '<tr>';
+      html += '<td class="wrap"><b>'+t.title+'</b>'+(t.comment?'<div class="sub">'+t.comment+'</div>':'')+'</td>';
+      html += '<td>'+(t.due||'—')+'</td>';
+      html += '<td>'+(t.status||'\u041D\u043E\u0432\u0430\u044F')+'</td>';
+      html += '<td>';
+      if(editable){
+        html += '<button class="btn small" data-action="edit" data-entity="task" data-id="'+t.id+'">\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C</button> ';
+        html += '<button class="btn small danger" data-action="delete" data-entity="task" data-id="'+t.id+'">\u0423\u0434\u0430\u043B\u0438\u0442\u044C</button>';
+      }
+      html += '</td></tr>';
+    });
+  }
+  html += '</table></div></div>';
+  return html;
+};
+
+function renderTaskCalendar(tasks){
+  var mk = taskCalendarMonth;
+  var parts = mk.split('-').map(Number);
+  var y = parts[0], m = parts[1];
+  var dim = daysInMonth(mk);
+  var today = todayISO();
+  var WK = ['\u041F\u043D','\u0412\u0442','\u0421\u0440','\u0427\u0442','\u041F\u0442','\u0421\u0431','\u0412\u0441'];
+  var firstDay = new Date(y, m-1, 1).getDay();
+  var startOffset = (firstDay+6)%7;
+
+  var tasksByDay = {};
+  tasks.forEach(function(t){
+    if(t.due && t.due.startsWith(mk)){
+      var day = parseInt(t.due.slice(8,10));
+      if(!tasksByDay[day]) tasksByDay[day]=[];
+      tasksByDay[day].push(t);
+    }
+  });
+
+  var cells = '';
+  for(var i=0;i<startOffset;i++) cells += '<td style="background:#f9fafb;"></td>';
+  for(var d=1;d<=dim;d++){
+    var iso = mk+'-'+String(d).padStart(2,'0');
+    var dayTasks = tasksByDay[d]||[];
+    var isToday = iso===today;
+    cells += '<td style="vertical-align:top;padding:4px;border:1px solid var(--border);'+(isToday?'background:#eef4ff;':'')+'">';
+    cells += '<div style="font-size:.78rem;font-weight:'+(isToday?'700':'400')+';color:'+(isToday?'var(--accent)':'var(--muted)')+';margin-bottom:2px;">'+d+'</div>';
+    dayTasks.slice(0,3).forEach(function(t){
+      cells += '<div style="font-size:.68rem;padding:1px 4px;border-radius:3px;margin-bottom:1px;background:#eef1f6;">'+t.title+'</div>';
+    });
+    if(dayTasks.length>3) cells += '<div style="font-size:.65rem;color:var(--muted);">+'+(dayTasks.length-3)+'</div>';
+    cells += '</td>';
+    if((startOffset+d)%7===0) cells += '</tr><tr>';
+  }
+
+  var html = '<div class="panel"><div class="panel-head"><h2>\u041A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u044C \u0437\u0430\u0434\u0430\u0447</h2>';
+  html += '<div class="tools">';
+  html += '<button class="btn small" data-action="cal-prev" data-entity="tasks">\u2190</button>';
+  html += '<input type="month" value="'+mk+'" data-filter="task-cal-month"/>';
+  html += '<button class="btn small" data-action="cal-next" data-entity="tasks">\u2192</button>';
+  html += '</div></div>';
+  html += '<div class="table-wrap"><table style="table-layout:fixed;"><tr>';
+  WK.forEach(function(d){ html += '<th style="text-align:center;font-size:.78rem;">'+d+'</th>'; });
+  html += '</tr><tr>' + cells + '</tr></table></div></div>';
+  return html;
+}
+
+FILTER_HANDLERS['task-status'] = function(el){ taskFilterStatus=el.dataset.val; render(); };
+FILTER_HANDLERS['task-city'] = function(el){ taskFilterCity=el.value; render(); };
+FILTER_HANDLERS['task-type'] = function(el){ taskFilterType=el.value; render(); };
+FILTER_HANDLERS['task-due-today'] = function(el){ taskFilterDueToday=el.checked; render(); };
+FILTER_HANDLERS['task-view'] = function(el){ taskView=el.dataset.val; render(); };
+FILTER_HANDLERS['task-cal-month'] = function(el){ taskCalendarMonth=el.value; render(); };
+
+document.addEventListener('click',function(e){
+  var pill=e.target.closest('.pill[data-filter="task-status"]');
+  if(pill) FILTER_HANDLERS['task-status'](pill);
+});
+
+ACTIONS.task = {
+  add: function(){ if(canCreateTasks()) taskForm(null); },
+  edit: function(id){ if(canManageTasks()) taskForm(db.tasks.find(function(x){return x.id===id;})); },
+  delete: function(id){
+    if(!canManageTasks()) return;
+    openConfirm('\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0437\u0430\u0434\u0430\u0447\u0443?', function(){
+      mutate(function(){ db.tasks=db.tasks.filter(function(t){return t.id!==id;}); });
+    });
+  },
+  'add-reminder': function(){
+    openForm('\u041D\u043E\u0432\u043E\u0435 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0435',[
+      {name:'date',label:'\u0414\u0430\u0442\u0430',type:'date',required:true},
+      {name:'text',label:'\u0422\u0435\u043A\u0441\u0442',required:true},
+      {name:'employeeId',label:'\u0414\u043B\u044F \u043A\u043E\u0433\u043E',type:'select',options:employeeOptionsWithEmpty}
+    ],{date:todayISO()},function(v){
+      mutate(function(){
+        if(!db.reminders) db.reminders=[];
+        db.reminders.push({id:uid('rm'),date:v.date,text:v.text,employeeId:v.employeeId||null,done:false,fired:false,createdAt:new Date().toISOString()});
+      });
+    });
+  },
+  'done-reminder': function(id){
+    mutate(function(){ var r=db.reminders.find(function(x){return x.id===id;}); if(r) r.done=true; });
+  },
+  'cal-prev': function(){
+    var parts=taskCalendarMonth.split('-').map(Number);
+    var pm=new Date(parts[0],parts[1]-2,1);
+    taskCalendarMonth=pm.getFullYear()+'-'+String(pm.getMonth()+1).padStart(2,'0');
+    render();
+  },
+  'cal-next': function(){
+    var parts=taskCalendarMonth.split('-').map(Number);
+    var nm=new Date(parts[0],parts[1],1);
+    taskCalendarMonth=nm.getFullYear()+'-'+String(nm.getMonth()+1).padStart(2,'0');
+    render();
+  }
+};
+
+function taskForm(task){
+  var overlay=document.getElementById('modal-overlay');
+  document.getElementById('modal-title').textContent=task?'\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0437\u0430\u0434\u0430\u0447\u0443':'\u041D\u043E\u0432\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430';
+  var body=document.getElementById('modal-body');
+  body.innerHTML = '<label class="field"><span>\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435</span><input id="tf-title" value="'+(task?task.title:'')+'"></label>'
+    + '<label class="field"><span>\u041E\u043F\u0438\u0441\u0430\u043D\u0438\u0435</span><textarea id="tf-comment" rows="2">'+(task?task.comment||'':'')+'</textarea></label>'
+    + '<label class="field"><span>\u0421\u0440\u043E\u043A</span><input type="date" id="tf-due" value="'+(task?task.due||todayISO():todayISO())+'"></label>'
+    + '<label class="field"><span>\u041F\u0440\u0438\u043E\u0440\u0438\u0442\u0435\u0442</span><select id="tf-priority">'
+    + ['\u0412\u044B\u0441\u043E\u043A\u0438\u0439','\u0421\u0440\u0435\u0434\u043D\u0438\u0439','\u041D\u0438\u0437\u043A\u0438\u0439'].map(function(x){return '<option '+(task&&task.priority===x?'selected':'')+'>'+x+'</option>';}).join('')
+    + '</select></label>';
+
+  var actions=document.getElementById('modal-actions');
+  actions.innerHTML='';
+  var cancel=document.createElement('button');cancel.className='btn';cancel.textContent='\u041E\u0442\u043C\u0435\u043D\u0430';cancel.onclick=closeModal;
+  var save=document.createElement('button');save.className='btn primary';save.textContent='\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C';
+  save.onclick=function(){
+    var title=document.getElementById('tf-title').value.trim();
+    var due=document.getElementById('tf-due').value;
+    if(!title||!due){alert('\u0417\u0430\u043F\u043E\u043B\u043D\u0438\u0442\u0435 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435 \u0438 \u0441\u0440\u043E\u043A');return;}
+    var v={title:title,comment:document.getElementById('tf-comment').value.trim(),due:due,priority:document.getElementById('tf-priority').value,status:task?task.status:'\u041D\u043E\u0432\u0430\u044F'};
+    mutate(function(){
+      if(task) Object.assign(task,v);
+      else db.tasks.push({id:uid('t'),createdAt:new Date().toISOString(),createdBy:currentUser.id,cityId:null,pointId:null,assigneeId:null,assigneeIds:[],responsibleId:null,...v});
+    });
+    closeModal();
+  };
+  actions.append(cancel,save);
+  overlay.classList.add('show');
+}
