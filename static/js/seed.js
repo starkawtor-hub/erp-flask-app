@@ -13,66 +13,87 @@ function seedData(){
     {id:'p-gora', cityId:'c-barnaul', name:'Гора', code:'Г', type:'retail', archived:false},
     {id:'p-vzlet', cityId:'c-barnaul', name:'Взлетная', code:'ВЗ', type:'retail', archived:false},
     {id:'p-dvorik', cityId:'c-barnaul', name:'Дворик', code:'Д', type:'retail', archived:false},
+    {id:'p-sitimarket', cityId:'c-barnaul', name:'Сити Маркет', code:'СМ', type:'retail', archived:false},
     {id:'p-granat', cityId:'c-ekb', name:'Гранат', code:'ГР', type:'retail', archived:false},
     {id:'p-omsk1', cityId:'c-omsk', name:'Точка 1', code:'Т1', type:'retail', archived:false},
   ];
+  // Сотрудники с должностями
   const employees = [
-    {id:'e-olga', name:'Ольга', cityId:'c-barnaul', pointId:'p-gora', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-01-01', email:'olga@company.ru', status:'active'},
-    {id:'e-tatiana', name:'Татьяна', cityId:'c-barnaul', pointId:'p-vzlet', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-02-02', email:'tatiana@company.ru', status:'active'},
-    {id:'e-oksana', name:'Оксана', cityId:'c-barnaul', pointId:'p-vzlet', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-03-03', email:'oksana@company.ru', status:'active'},
-    {id:'e-denis', name:'Денис', cityId:'c-barnaul', pointId:'p-dvorik', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-04-04', email:'denis@company.ru', status:'active'},
-    {id:'e-olgas', name:'Ольга Сергеевна', cityId:'c-barnaul', pointId:'p-dvorik', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-05-05', email:'olga.s@company.ru', status:'active'},
-    {id:'e-egor', name:'Егор', cityId:'c-barnaul', pointId:null, role:'Старший розницы', rateType:'salary', rate:60000, phone:'+7 900 100-06-06', email:'egor@company.ru', status:'active'},
-    {id:'e-horiki', name:'Хорики', cityId:'c-barnaul', pointId:null, role:'Менеджер опта', rateType:'salary', rate:50000, phone:'+7 900 100-07-07', email:'horiki@company.ru', status:'active'},
-    {id:'e-andrey', name:'Андрей', cityId:'c-ekb', pointId:null, role:'Директор города', rateType:'salary', rate:100000, phone:'+7 900 100-08-08', email:'andrey@company.ru', status:'active'},
-    {id:'e-natalia', name:'Наталья', cityId:'c-ekb', pointId:'p-granat', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-09-09', email:'natalia@company.ru', status:'active'},
-    {id:'e-dmitry', name:'Дмитрий', cityId:'c-omsk', pointId:null, role:'Директор города', rateType:'salary', rate:100000, phone:'+7 900 100-10-10', email:'dmitry@company.ru', status:'active'},
+    // Барнаул
+    {id:'e-egor', name:'Гуревич Егор Павлович', surname:'Гуревич', firstName:'Егор', patronymic:'Павлович', cityIds:['c-barnaul'], pointIds:['p-gora','p-sitimarket'], cityId:'c-barnaul', pointId:'p-gora', role:'Старший розницы', rateType:'salary', rate:60000, phone:'+7 900 100-06-06', email:'egor@company.ru', status:'active', hireDate:'2023-03-15'},
+    {id:'e-denis', name:'Бирюков Денис', surname:'Бирюков', firstName:'Денис', patronymic:'', cityIds:['c-barnaul'], pointIds:['p-gora','p-sitimarket'], cityId:'c-barnaul', pointId:'p-gora', role:'Старший продавец', rateType:'salary', rate:45000, phone:'+7 900 100-04-04', email:'denis@company.ru', status:'active', hireDate:'2023-06-01'},
+    {id:'e-olga', name:'Ольга', surname:'', firstName:'Ольга', patronymic:'', cityIds:['c-barnaul'], pointIds:['p-gora'], cityId:'c-barnaul', pointId:'p-gora', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-01-01', email:'olga@company.ru', status:'active', hireDate:'2024-01-10'},
+    {id:'e-tatiana', name:'Татьяна', surname:'', firstName:'Татьяна', patronymic:'', cityIds:['c-barnaul'], pointIds:['p-vzlet'], cityId:'c-barnaul', pointId:'p-vzlet', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-02-02', email:'tatiana@company.ru', status:'active', hireDate:'2024-02-15'},
+    {id:'e-oksana', name:'Оксана', surname:'', firstName:'Оксана', patronymic:'', cityIds:['c-barnaul'], pointIds:['p-vzlet'], cityId:'c-barnaul', pointId:'p-vzlet', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-03-03', email:'oksana@company.ru', status:'active', hireDate:'2024-03-01'},
+    {id:'e-olgas', name:'Ольга Сергеевна', surname:'', firstName:'Ольга Сергеевна', patronymic:'', cityIds:['c-barnaul'], pointIds:['p-dvorik'], cityId:'c-barnaul', pointId:'p-dvorik', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-05-05', email:'olga.s@company.ru', status:'active', hireDate:'2024-01-20'},
+    {id:'e-horiki', name:'Хорики', surname:'', firstName:'Хорики', patronymic:'', cityIds:['c-barnaul'], pointIds:[], cityId:'c-barnaul', pointId:null, role:'Менеджер', rateType:'salary', rate:50000, phone:'+7 900 100-07-07', email:'horiki@company.ru', status:'active', hireDate:'2023-01-10'},
+    // Екатеринбург
+    {id:'e-andrey', name:'Андрей', surname:'', firstName:'Андрей', patronymic:'', cityIds:['c-ekb'], pointIds:[], cityId:'c-ekb', pointId:null, role:'Директор города', rateType:'salary', rate:100000, phone:'+7 900 100-08-08', email:'andrey@company.ru', status:'active', hireDate:'2022-06-01'},
+    {id:'e-natalia', name:'Наталья', surname:'', firstName:'Наталья', patronymic:'', cityIds:['c-ekb'], pointIds:['p-granat'], cityId:'c-ekb', pointId:'p-granat', role:'Продавец', rateType:'shift', rate:2500, phone:'+7 900 100-09-09', email:'natalia@company.ru', status:'active', hireDate:'2024-04-01'},
+    // Омск
+    {id:'e-dmitry', name:'Дмитрий', surname:'', firstName:'Дмитрий', patronymic:'', cityIds:['c-omsk'], pointIds:[], cityId:'c-omsk', pointId:null, role:'Директор города', rateType:'salary', rate:100000, phone:'+7 900 100-10-10', email:'dmitry@company.ru', status:'active', hireDate:'2022-09-01'},
   ];
+  // График на июль 2026
   const shifts = [];
+  const july = '2026-07';
   const retailStaff = {
-    'p-gora':['e-olga'], 'p-vzlet':['e-tatiana','e-oksana'], 'p-dvorik':['e-denis','e-olgas'], 'p-granat':['e-natalia']
+    'p-gora':['e-olga','e-denis'], 'p-vzlet':['e-tatiana','e-oksana'],
+    'p-dvorik':['e-olgas'], 'p-granat':['e-natalia']
   };
-  for(let offset=-3; offset<=4; offset++){
-    const d = new Date(today); d.setDate(d.getDate()+offset);
-    const iso = d.toISOString().slice(0,10);
-    Object.entries(retailStaff).forEach(([pointId, staff], idx)=>{
-      const person = staff[Math.abs(offset+idx) % staff.length];
-      shifts.push({id:uid('sh'), employeeId:person, pointId, date:iso, start:'09:00', end:'21:00', type:'Рабочая смена', status: offset<0?'confirmed': (offset===0?'planned':'planned')});
+  // Заполняем июль — 31 день
+  for(let day=1; day<=31; day++){
+    const iso = july + '-' + String(day).padStart(2,'0');
+    const d = new Date(2026, 6, day);
+    const dow = d.getDay(); // 0=Вс, 1=Пн, ...
+    Object.entries(retailStaff).forEach(([pointId, staff])=>{
+      staff.forEach((empId, idx)=>{
+        // Чередуем выходные: каждому 2 рабочих / 1 выходной
+        const cycle = (day + idx) % 3;
+        if(cycle === 0){
+          // Выходной
+          shifts.push({id:uid('sh'), employeeId:empId, pointId, date:iso, start:'09:00', end:'21:00', type:'Выходной', status:'confirmed'});
+        } else {
+          // Рабочая смена
+          shifts.push({id:uid('sh'), employeeId:empId, pointId, date:iso, start:'09:00', end:'21:00', type:'Рабочая смена', status: day <= today.getDate() ? 'confirmed' : 'planned'});
+        }
+      });
     });
   }
   function shiftDate(off){ const d=new Date(today); d.setDate(d.getDate()+off); return d.toISOString().slice(0,10); }
   const tasks = [
     {id:uid('t'), title:'Проверить ценники на витрине', assigneeId:'e-olga', cityId:'c-barnaul', pointId:'p-gora', due: shiftDate(-1), priority:'Средний', status:'Просрочена', comment:''},
     {id:uid('t'), title:'Сдать отчет по кассе', assigneeId:'e-tatiana', cityId:'c-barnaul', pointId:'p-vzlet', due: shiftDate(0), priority:'Высокий', status:'В работе', comment:''},
-    {id:uid('t'), title:'Инвентаризация холодильников', assigneeId:'e-denis', cityId:'c-barnaul', pointId:'p-dvorik', due: shiftDate(2), priority:'Средний', status:'Назначена', comment:''},
+    {id:uid('t'), title:'Инвентаризация холодильников', assigneeId:'e-denis', cityId:'c-barnaul', pointId:'p-gora', due: shiftDate(2), priority:'Средний', status:'Назначена', comment:''},
     {id:uid('t'), title:'Связаться с клиентом «Ресторан Плюс»', assigneeId:'e-horiki', cityId:'c-barnaul', pointId:null, due: shiftDate(0), priority:'Высокий', status:'В работе', comment:'Обещали оплату'},
-    {id:uid('t'), title:'Утвердить график на следующий месяц', assigneeId:'e-egor', cityId:'c-barnaul', pointId:null, due: shiftDate(5), priority:'Высокий', status:'Запланирована', comment:''},
+    {id:uid('t'), title:'Утвердить график на август', assigneeId:'e-egor', cityId:'c-barnaul', pointId:null, due: shiftDate(5), priority:'Высокий', status:'Запланирована', comment:''},
   ];
   const retailPlans = [
     {id:uid('rp'), pointId:'p-gora', month:mk, plan1:1200000, bonus1:5, plan2:1500000, bonus2:10, plan3:1800000, bonus3:15},
     {id:uid('rp'), pointId:'p-vzlet', month:mk, plan1:1500000, bonus1:4, plan2:1800000, bonus2:8, plan3:2100000, bonus3:12},
     {id:uid('rp'), pointId:'p-dvorik', month:mk, plan1:1000000, bonus1:5, plan2:1300000, bonus2:9, plan3:1600000, bonus3:14},
+    {id:uid('rp'), pointId:'p-sitimarket', month:mk, plan1:1400000, bonus1:5, plan2:1700000, bonus2:10, plan3:2000000, bonus3:15},
     {id:uid('rp'), pointId:'p-granat', month:mk, plan1:900000, bonus1:5, plan2:1150000, bonus2:9, plan3:1400000, bonus3:13},
     {id:uid('rp'), pointId:'p-omsk1', month:mk, plan1:800000, bonus1:5, plan2:1000000, bonus2:9, plan3:1250000, bonus3:13},
   ];
+  // Продажи за июль — генерируем данные
   const retailSales = [];
-  const dayOfMonth = today.getDate();
   function distribute(pointId, total, employeeId){
-    const days = Math.min(dayOfMonth, 27);
+    const days = 31;
     let remaining = total;
     for(let day=1; day<=days; day++){
-      const iso = mk + '-' + String(day).padStart(2,'0');
-      const share = day===days ? remaining : Math.round(total/days * (0.8+Math.random()*0.4));
+      const iso = july + '-' + String(day).padStart(2,'0');
+      const share = day===days ? remaining : Math.round(total/days * (0.7+Math.random()*0.6));
       const amount = day===days ? remaining : Math.min(share, remaining-1000);
       remaining -= amount;
-      retailSales.push({id:uid('rs'), pointId, date:iso, amount:Math.max(amount,0), employeeId, receiptCount:Math.floor(Math.random()*20)+5, comment:''});
+      retailSales.push({id:uid('rs'), pointId, date:iso, amount:Math.max(amount,0), cash:Math.round(amount*0.6), noncash:Math.round(amount*0.4), employeeId, receiptCount:Math.floor(Math.random()*25)+8, comment:''});
     }
   }
-  distribute('p-gora', Math.round(1620000*dayOfMonth/30), 'e-olga');
-  distribute('p-vzlet', Math.round(1470000*dayOfMonth/30), 'e-tatiana');
-  distribute('p-dvorik', Math.round(1310000*dayOfMonth/30), 'e-denis');
-  distribute('p-granat', Math.round(980000*dayOfMonth/30), 'e-natalia');
-  distribute('p-omsk1', Math.round(760000*dayOfMonth/30), null);
+  distribute('p-gora', 1620000, 'e-olga');
+  distribute('p-vzlet', 1470000, 'e-tatiana');
+  distribute('p-dvorik', 1310000, 'e-olgas');
+  distribute('p-sitimarket', 1550000, 'e-denis');
+  distribute('p-granat', 980000, 'e-natalia');
+  distribute('p-omsk1', 760000, null);
   const wholesalePlans = [
     {id:uid('wp'), cityId:'c-barnaul', month:mk, plan1:4000000, bonus1:3, plan2:5000000, bonus2:5, plan3:6000000, bonus3:8},
     {id:uid('wp'), cityId:'c-ekb', month:mk, plan1:3000000, bonus1:3, plan2:4000000, bonus2:5, plan3:5000000, bonus3:7},
@@ -85,7 +106,7 @@ function seedData(){
   ];
   const wholesalePayments = [];
   function distributeWholesale(cityId, clientId, total){
-    const days = Math.min(dayOfMonth, 25);
+    const days = 25;
     let remaining = total;
     for(let day=1; day<=days; day+=3){
       const iso = mk + '-' + String(day).padStart(2,'0');
@@ -94,9 +115,9 @@ function seedData(){
       wholesalePayments.push({id:uid('wpay'), cityId, clientId, date:iso, amount:Math.max(amount,0), type:'Оплата', comment:''});
     }
   }
-  distributeWholesale('c-barnaul','cl-restplus', Math.round(5400000*dayOfMonth/30*0.6));
-  distributeWholesale('c-barnaul','cl-market5', Math.round(5400000*dayOfMonth/30*0.4));
-  distributeWholesale('c-ekb','cl-cafe-ekb', Math.round(2100000*dayOfMonth/30));
+  distributeWholesale('c-barnaul','cl-restplus', Math.round(5400000*0.6));
+  distributeWholesale('c-barnaul','cl-market5', Math.round(5400000*0.4));
+  distributeWholesale('c-ekb','cl-cafe-ekb', 2100000);
   const receivables = [
     {id:uid('rec'), clientId:'cl-restplus', amount:180000, dueDate: shiftDate(-2), status:'Просрочена', managerId:'e-horiki', comment:'Обещали оплатить на этой неделе'},
     {id:uid('rec'), clientId:'cl-market5', amount:65000, dueDate: shiftDate(3), status:'В работе', managerId:'e-horiki', comment:''},
@@ -118,7 +139,8 @@ function seedData(){
       {id:uid('dl'), title:'Оптовая поставка «Магазин №5»', clientId:'cl-market5', cityId:'c-barnaul', managerId:'e-horiki', amount:720000, stage:'closed_won', probability:100, createdAt:shiftDate(-15), dueDate:shiftDate(-2), comment:'Оплачено, отгружено'},
       {id:uid('dl'), title:'Поставка для «Кафе Экб»', clientId:'cl-cafe-ekb', cityId:'c-ekb', managerId:'e-andrey', amount:310000, stage:'lead', probability:10, createdAt:todayISO(), dueDate:shiftDate(20), comment:'Первичный контакт'},
       {id:uid('dl'), title:'Корпоративный заказ «ОмскХлеб»', clientId:null, cityId:'c-omsk', managerId:'e-dmitry', amount:550000, stage:'negotiation', probability:50, createdAt:shiftDate(-5), dueDate:shiftDate(8), comment:'Согласование условий'},
-      {id:uid('dl'), title:'Розничный контракт «Точка 1»', clientId:null, cityId:'c-omsk', managerId:'e-dmitry', amount:95000, stage:'closed_lost', probability:0, createdAt:shiftDate(-20), dueDate:shiftDate(-10), comment:'Клиент отказался, цена не устроила'},
+      {id:uid('dl'), title:'Розничный контракт «Точка 1»', clientId:null, cityId:'c-omsk', managerId:'e-dmitry', amount:95000, stage:'closed_lost', probability:0, createdAt:shiftDate(-20), dueDate:shiftDate(-10), comment:'Клиент отказался'},
     ],
+    notifications: [],
   };
 }
