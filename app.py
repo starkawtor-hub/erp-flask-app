@@ -77,6 +77,155 @@ def _ensure_admin():
     db.session.commit()
 
 
+def _seed_demo_data_if_empty():
+    """Auto-seed demo data when database is empty (after redeploy)."""
+    if City.query.first():
+        return  # Data already exists
+    
+    import secrets as _secrets
+    from datetime import date, timedelta
+    
+    today = date.today()
+    mk = today.strftime('%Y-%m')
+    
+    # Cities
+    cities = [
+        City(id='c-barnaul', name='Барнаул'),
+        City(id='c-ekb', name='Екатеринбург'),
+        City(id='c-omsk', name='Омск'),
+    ]
+    for c in cities:
+        db.session.add(c)
+    
+    # Points
+    points = [
+        Point(id='p-gora', name='Гора', code='Г', city_id='c-barnaul', type='retail'),
+        Point(id='p-vzlet', name='Взлетная', code='ВЗ', city_id='c-barnaul', type='retail'),
+        Point(id='p-dvorik', name='Дворик', code='Д', city_id='c-barnaul', type='retail'),
+        Point(id='p-sitimarket', name='Сити Маркет', code='СМ', city_id='c-barnaul', type='retail'),
+        Point(id='p-granat', name='Гранат', code='ГР', city_id='c-ekb', type='retail'),
+        Point(id='p-omsk1', name='Точка 1', code='Т1', city_id='c-omsk', type='retail'),
+    ]
+    for p in points:
+        db.session.add(p)
+    
+    # Employees
+    employees = [
+        Employee(id='e-egor', name='Гуревич Егор Павлович', city_id='c-barnaul', point_id='p-gora', city_ids=['c-barnaul'], point_ids=['p-gora','p-sitimarket'], role='Старший розницы', rate_type='salary', rate=60000, phone='+7 900 100-06-06', status='active', hire_date='2023-03-15'),
+        Employee(id='e-denis', name='Бирюков Денис', city_id='c-barnaul', point_id='p-gora', city_ids=['c-barnaul'], point_ids=['p-gora','p-sitimarket'], role='Старший продавец', rate_type='salary', rate=45000, phone='+7 900 100-04-04', status='active', hire_date='2023-06-01'),
+        Employee(id='e-olga', name='Ольга', city_id='c-barnaul', point_id='p-gora', city_ids=['c-barnaul'], point_ids=['p-gora'], role='Продавец', rate_type='shift', rate=2500, phone='+7 900 100-01-01', status='active', hire_date='2024-01-10'),
+        Employee(id='e-tatiana', name='Татьяна', city_id='c-barnaul', point_id='p-vzlet', city_ids=['c-barnaul'], point_ids=['p-vzlet'], role='Продавец', rate_type='shift', rate=2500, phone='+7 900 100-02-02', status='active', hire_date='2024-02-15'),
+        Employee(id='e-oksana', name='Оксана', city_id='c-barnaul', point_id='p-vzlet', city_ids=['c-barnaul'], point_ids=['p-vzlet'], role='Продавец', rate_type='shift', rate=2500, phone='+7 900 100-03-03', status='active', hire_date='2024-03-01'),
+        Employee(id='e-olgas', name='Ольга Сергеевна', city_id='c-barnaul', point_id='p-dvorik', city_ids=['c-barnaul'], point_ids=['p-dvorik'], role='Продавец', rate_type='shift', rate=2500, phone='+7 900 100-05-05', status='active', hire_date='2024-01-20'),
+        Employee(id='e-horiki', name='Хорики', city_id='c-barnaul', point_id=None, city_ids=['c-barnaul'], point_ids=[], role='Менеджер', rate_type='salary', rate=50000, phone='+7 900 100-07-07', status='active', hire_date='2023-01-10'),
+        Employee(id='e-andrey', name='Андрей', city_id='c-ekb', point_id=None, city_ids=['c-ekb'], point_ids=[], role='Директор города', rate_type='salary', rate=100000, phone='+7 900 100-08-08', status='active', hire_date='2022-06-01'),
+        Employee(id='e-natalia', name='Наталья', city_id='c-ekb', point_id='p-granat', city_ids=['c-ekb'], point_ids=['p-granat'], role='Продавец', rate_type='shift', rate=2500, phone='+7 900 100-09-09', status='active', hire_date='2024-04-01'),
+        Employee(id='e-dmitry', name='Дмитрий', city_id='c-omsk', point_id=None, city_ids=['c-omsk'], point_ids=[], role='Директор города', rate_type='salary', rate=100000, phone='+7 900 100-10-10', status='active', hire_date='2022-09-01'),
+    ]
+    for e in employees:
+        db.session.add(e)
+    
+    # Shifts for July 2026
+    retail_staff = {'p-gora':['e-olga','e-denis'], 'p-vzlet':['e-tatiana','e-oksana'], 'p-dvorik':['e-olgas'], 'p-granat':['e-natalia']}
+    for day in range(1, 32):
+        iso = f'2026-07-{day:02d}'
+        for point_id, staff in retail_staff.items():
+            for idx, emp_id in enumerate(staff):
+                cycle = (day + idx) % 3
+                shift_type = 'Выходной' if cycle == 0 else 'Рабочая смена'
+                status = 'confirmed' if day <= today.day else 'planned'
+                db.session.add(Shift(
+                    id=f'sh-{_secrets.token_hex(6)}', employee_id=emp_id, point_id=point_id,
+                    date=iso, start='09:00', end='21:00', type=shift_type, status=status
+                ))
+    
+    # Tasks
+    def shift_date(off):
+        return (today + timedelta(days=off)).isoformat()
+    
+    tasks = [
+        Task(id=f't-{_secrets.token_hex(6)}', title='Проверить ценники на витрине', assignee_id='e-olga', city_id='c-barnaul', point_id='p-gora', due=shift_date(-1), priority='Средний', status='Просрочена'),
+        Task(id=f't-{_secrets.token_hex(6)}', title='Сдать отчет по кассе', assignee_id='e-tatiana', city_id='c-barnaul', point_id='p-vzlet', due=shift_date(0), priority='Высокий', status='В работе'),
+        Task(id=f't-{_secrets.token_hex(6)}', title='Инвентаризация холодильников', assignee_id='e-denis', city_id='c-barnaul', point_id='p-gora', due=shift_date(2), priority='Средний', status='Назначена'),
+        Task(id=f't-{_secrets.token_hex(6)}', title='Связаться с клиентом «Ресторан Плюс»', assignee_id='e-horiki', city_id='c-barnaul', due=shift_date(0), priority='Высокий', status='В работе', comment='Обещали оплату'),
+        Task(id=f't-{_secrets.token_hex(6)}', title='Утвердить график на август', assignee_id='e-egor', city_id='c-barnaul', due=shift_date(5), priority='Высокий', status='Новая'),
+    ]
+    for t in tasks:
+        db.session.add(t)
+    
+    # Retail plans
+    plans = [
+        RetailPlan(id=f'rp-{_secrets.token_hex(6)}', point_id='p-gora', month=mk, plan1=1200000, bonus1=5, plan2=1500000, bonus2=10, plan3=1800000, bonus3=15),
+        RetailPlan(id=f'rp-{_secrets.token_hex(6)}', point_id='p-vzlet', month=mk, plan1=1500000, bonus1=4, plan2=1800000, bonus2=8, plan3=2100000, bonus3=12),
+        RetailPlan(id=f'rp-{_secrets.token_hex(6)}', point_id='p-dvorik', month=mk, plan1=1000000, bonus1=5, plan2=1300000, bonus2=9, plan3=1600000, bonus3=14),
+        RetailPlan(id=f'rp-{_secrets.token_hex(6)}', point_id='p-sitimarket', month=mk, plan1=1400000, bonus1=5, plan2=1700000, bonus2=10, plan3=2000000, bonus3=15),
+        RetailPlan(id=f'rp-{_secrets.token_hex(6)}', point_id='p-granat', month=mk, plan1=900000, bonus1=5, plan2=1150000, bonus2=9, plan3=1400000, bonus3=13),
+        RetailPlan(id=f'rp-{_secrets.token_hex(6)}', point_id='p-omsk1', month=mk, plan1=800000, bonus1=5, plan2=1000000, bonus2=9, plan3=1250000, bonus3=13),
+    ]
+    for p in plans:
+        db.session.add(p)
+    
+    # Retail sales for July
+    import random
+    random.seed(42)
+    totals = {'p-gora': 1620000, 'p-vzlet': 1470000, 'p-dvorik': 1310000, 'p-sitimarket': 1550000, 'p-granat': 980000, 'p-omsk1': 760000}
+    emp_by_point = {'p-gora': 'e-olga', 'p-vzlet': 'e-tatiana', 'p-dvorik': 'e-olgas', 'p-sitimarket': 'e-denis', 'p-granat': 'e-natalia', 'p-omsk1': None}
+    for pt_id, total in totals.items():
+        days = 31
+        remaining = total
+        for day in range(1, days + 1):
+            iso = f'2026-07-{day:02d}'
+            share = total // days if day < days else remaining
+            amount = min(share, remaining - 1000) if day < days else remaining
+            amount = max(amount, 0)
+            remaining -= amount
+            db.session.add(RetailSale(
+                id=f'rs-{_secrets.token_hex(6)}', point_id=pt_id, date=iso,
+                amount=amount, cash=round(amount * 0.6), noncash=round(amount * 0.4),
+                employee_id=emp_by_point.get(pt_id), receipt_count=random.randint(8, 30)
+            ))
+    
+    # Wholesale plans
+    wp = [
+        WholesalePlan(id=f'wp-{_secrets.token_hex(6)}', city_id='c-barnaul', month=mk, plan1=4000000, bonus1=3, plan2=5000000, bonus2=5, plan3=6000000, bonus3=8),
+        WholesalePlan(id=f'wp-{_secrets.token_hex(6)}', city_id='c-ekb', month=mk, plan1=3000000, bonus1=3, plan2=4000000, bonus2=5, plan3=5000000, bonus3=7),
+        WholesalePlan(id=f'wp-{_secrets.token_hex(6)}', city_id='c-omsk', month=mk, plan1=2500000, bonus1=2, plan2=3000000, bonus2=4, plan3=4000000, bonus3=6),
+    ]
+    for p in wp:
+        db.session.add(p)
+    
+    # Clients
+    clients = [
+        Client(id=f'cl-{_secrets.token_hex(6)}', name='Ресторан «Плюс»', city_id='c-barnaul', manager_id='e-horiki', phone='+7 900 000-11-22', segment='HoReCa', contact_name='Ирина, закупщик', assortment='Полуфабрикаты, соусы'),
+        Client(id=f'cl-{_secrets.token_hex(6)}', name='Магазин №5', city_id='c-barnaul', manager_id='e-horiki', phone='+7 900 000-33-44', segment='Розница', contact_name='Сергей, директор', assortment='Бакалея, напитки'),
+        Client(id=f'cl-{_secrets.token_hex(6)}', name='Кофейня «Уют»', city_id='c-ekb', manager_id='e-andrey', phone='+7 900 000-55-66', segment='HoReCa', contact_name='Мария, управляющий', assortment='Кофе, десерты'),
+    ]
+    for c in clients:
+        db.session.add(c)
+    
+    # Deals
+    deals = [
+        Deal(id=f'dl-{_secrets.token_hex(6)}', title='Оптовая поставка «Ресторан Плюс»', city_id='c-barnaul', manager_id='e-horiki', amount=450000, stage='negotiation', probability=60, created_at=today.isoformat(), comment='Ждут финальное предложение'),
+        Deal(id=f'dl-{_secrets.token_hex(6)}', title='Розничный контракт «Кафе Восток»', city_id='c-ekb', manager_id='e-andrey', amount=180000, stage='proposal', probability=40, created_at=today.isoformat(), comment='Отправили КП'),
+        Deal(id=f'dl-{_secrets.token_hex(6)}', title='Оптовая поставка «Магазин №5»', city_id='c-barnaul', manager_id='e-horiki', amount=720000, stage='closed_won', probability=100, created_at=(today - timedelta(days=15)).isoformat(), comment='Оплачено'),
+        Deal(id=f'dl-{_secrets.token_hex(6)}', title:'Поставка для «Кафе Экб»', city_id='c-ekb', manager_id='e-andrey', amount=310000, stage='lead', probability=10, created_at=today.isoformat(), comment='Первичный контакт'),
+        Deal(id=f'dl-{_secrets.token_hex(6)}', title='Корпоративный заказ «ОмскХлеб»', city_id='c-omsk', manager_id='e-dmitry', amount=550000, stage='negotiation', probability=50, created_at=(today - timedelta(days=5)).isoformat(), comment='Согласование условий'),
+    ]
+    for d in deals:
+        db.session.add(d)
+    
+    # Receivables
+    rec = [
+        Receivable(id=f'rec-{_secrets.token_hex(6)}', amount=180000, due_date=(today - timedelta(days=2)).isoformat(), manager_id='e-horiki', status='Просрочена', comment='Обещали оплатить'),
+        Receivable(id=f'rec-{_secrets.token_hex(6)}', amount=65000, due_date=(today + timedelta(days=3)).isoformat(), manager_id='e-horiki', status='В работе'),
+    ]
+    for r in rec:
+        db.session.add(r)
+    
+    db.session.commit()
+    print(f"Demo data seeded: {len(cities)} cities, {len(points)} points, {len(employees)} employees")
+
+
 def create_app():
     app = Flask(__name__)
     app.secret_key = _load_or_create_secret_key()
@@ -101,6 +250,7 @@ def create_app():
     with app.app_context():
         db.create_all()
         _ensure_admin()
+        _seed_demo_data_if_empty()
     
     # Store limiter on app for use in routes
     app.limiter = limiter
