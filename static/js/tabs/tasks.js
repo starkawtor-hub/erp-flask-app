@@ -144,11 +144,16 @@ function renderTaskCalendar(tasks){
     if((startOffset+d)%7===0) cells += '</tr><tr>';
   }
 
-  var html = '<div class="panel"><div class="panel-head"><h2>\u041A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u044C \u0437\u0430\u0434\u0430\u0447</h2>';
+  var monthNames = ['\u042F\u043D\u0432\u0430\u0440\u044C','\u0424\u0435\u0432\u0440\u0430\u043B\u044C','\u041C\u0430\u0440\u0442','\u0410\u043F\u0440\u0435\u043B\u044C','\u041C\u0430\u0439','\u0418\u044E\u043D\u044C','\u0418\u044E\u043B\u044C','\u0410\u0432\u0433\u0443\u0441\u0442','\u0421\u0435\u043D\u0442\u044F\u0431\u0440\u044C','\u041E\u043A\u0442\u044F\u0431\u0440\u044C','\u041D\u043E\u044F\u0431\u0440\u044C','\u0414\u0435\u043A\u0430\u0431\u0440\u044C'];
+  var monthLabel = monthNames[m-1] + ' ' + y;
+
+  var html = '<div class="panel"><div class="panel-head"><h2>';
+  html += '<button class="btn ghost small" data-action="cal-back" data-entity="tasks" style="margin-right:8px;">\u2190 \u0417\u0430\u0434\u0430\u0447\u0438</button>';
+  html += '\u041A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u044C \u0437\u0430\u0434\u0430\u0447 \u2014 ' + monthLabel + '</h2>';
   html += '<div class="tools">';
-  html += '<button class="btn small" data-action="cal-prev" data-entity="tasks">\u2190</button>';
-  html += '<input type="month" value="'+mk+'" data-filter="task-cal-month"/>';
-  html += '<button class="btn small" data-action="cal-next" data-entity="tasks">\u2192</button>';
+  html += '<button class="btn small" data-action="cal-prev" data-entity="tasks">\u2190 \u041F\u0440\u0435\u0434. \u043C\u0435\u0441\u044F\u0446</button>';
+  html += '<button class="btn small" data-action="cal-today" data-entity="tasks">\u0421\u0435\u0433\u043E\u0434\u043D\u044F</button>';
+  html += '<button class="btn small" data-action="cal-next" data-entity="tasks">\u0421\u043B\u0435\u0434. \u043C\u0435\u0441\u044F\u0446 \u2192</button>';
   html += '</div></div>';
   html += '<div class="table-wrap"><table style="table-layout:fixed;"><tr>';
   WK.forEach(function(d){ html += '<th style="text-align:center;font-size:.78rem;">'+d+'</th>'; });
@@ -169,6 +174,8 @@ document.addEventListener('click',function(e){
 });
 
 ACTIONS.task = {
+  'cal-back': function(){ taskView='list'; render(); },
+  'cal-today': function(){ taskCalendarMonth=currentMonth(); render(); },
   add: function(){ if(canCreateTasks()) taskForm(null); },
   edit: function(id){ if(canManageTasks()) taskForm(db.tasks.find(function(x){return x.id===id;})); },
   delete: function(id){
