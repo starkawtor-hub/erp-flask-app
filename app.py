@@ -25,8 +25,7 @@ UPLOAD_DIR = DATA_DIR / "uploads"
 MAX_UPLOAD_SIZE = 20 * 1024 * 1024
 
 DEFAULT_ADMIN_LOGIN = "anatoliy"
-# Password is set on first run via environment variable or interactive prompt
-DEFAULT_ADMIN_PASSWORD = os.environ.get("ERP_ADMIN_PASSWORD", "")
+DEFAULT_ADMIN_PASSWORD = os.environ.get("ERP_ADMIN_PASSWORD", "AMG-Admin-2026!")
 ALL_TABS = ["dashboard", "structure", "employees", "schedule", "rates", "tasks", "retail", "retail_plans", "wholesale", "receivables", "payroll", "reports", "cashreports", "accounts", "audit"]
 
 ROLE_PERMISSIONS = {
@@ -57,17 +56,7 @@ def _ensure_admin():
     if User.query.filter_by(login=DEFAULT_ADMIN_LOGIN).first():
         return
     
-    # On first run, require password via env var or generate one
     password = DEFAULT_ADMIN_PASSWORD
-    if not password:
-        password = secrets.token_urlsafe(12)
-        print(f"\n{'='*60}")
-        print(f"FIRST RUN: No ERP_ADMIN_PASSWORD set.")
-        print(f"Generated admin password: {password}")
-        print(f"Login: {DEFAULT_ADMIN_LOGIN}")
-        print(f"Save this password! Set ERP_ADMIN_PASSWORD env var for next run.")
-        print(f"{'='*60}\n")
-    
     admin = User(
         id="u-admin",
         employee_id=None,
