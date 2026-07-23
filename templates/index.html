@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Панель управления сетью</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="print-area"></div>
+<div id="login-screen">
+  <form id="login-card">
+    <h2>Вход в систему</h2><div class="login-sub">Панель управления сетью</div>
+    <label class="field"><span>Логин</span><input id="login-name" autocomplete="username" required></label>
+    <label class="field"><span>Пароль</span><input id="login-password" type="password" autocomplete="current-password" required></label>
+    <button class="btn primary" style="width:100%" type="submit">Войти</button><div id="login-error" class="login-error"></div>
+  </form>
+</div>
+<div id="app" style="display:none">
+  <aside id="sidebar">
+    <div class="brand">Сеть · Управление<small>Прототип единой системы</small></div>
+    <button id="mobile-toggle" class="btn" style="display:none;position:fixed;top:10px;left:10px;z-index:201;">☰</button>
+    <nav id="navlist"></nav>
+    <div class="footer-note">Данные — демо-заполнение. Все цифры можно менять.</div>
+  </aside>
+  <div id="main">
+    <div id="topbar">
+      <h1 id="page-title">Дашборд</h1>
+      <div class="controls">
+        <span id="current-user" class="user-chip"></span>
+        <button class="btn" id="notif-btn" style="position:relative;">🔔<span id="notif-badge" class="badge bad" style="display:none;position:absolute;top:-8px;right:-8px;padding:1px 5px;font-size:.65rem;"></span></button>
+        <button class="btn" id="export-btn" title="Экспорт данных">📥</button>
+        <label id="role-wrap" class="field" style="margin:0;"><span>Роль (просмотр)</span><select id="role-select"></select></label>
+        <button class="btn" id="role-reset-btn" style="display:none;" title="Вернуться к своей роли администратора">↩ Своя роль</button>
+        <button class="btn" id="logout-btn">Выйти</button>
+      </div>
+    </div>
+    <div id="view"></div>
+  </div>
+</div>
+
+<div id="modal-overlay">
+  <div id="modal-box">
+    <h3 id="modal-title"></h3>
+    <div id="modal-body"></div>
+    <div id="modal-actions"></div>
+  </div>
+</div>
+
+<!-- JS: порядок загрузки важен -->
+<script src="/static/js/utils.js"></script>
+<script src="/static/js/api.js"></script>
+<script src="/static/js/nav.js"></script>
+<script src="/static/js/modal.js"></script>
+<script src="/static/js/notifications.js"></script>
+<!-- Табы -->
+<script src="/static/js/tabs/dashboard.js"></script>
+<script src="/static/js/tabs/structure.js"></script>
+<script src="/static/js/tabs/employees.js"></script>
+<script src="/static/js/tabs/schedule.js"></script>
+<script src="/static/js/tabs/rates.js"></script>
+<script src="/static/js/tabs/tasks.js"></script>
+<script src="/static/js/tabs/retail.js"></script>
+<script src="/static/js/tabs/wholesale.js"></script>
+<script src="/static/js/tabs/clients.js"></script>
+<script src="/static/js/tabs/deals.js"></script>
+<script src="/static/js/tabs/receivables.js"></script>
+<script src="/static/js/tabs/payroll.js"></script>
+<script src="/static/js/tabs/reports.js"></script>
+<script src="/static/js/tabs/analytics.js"></script>
+<script src="/static/js/tabs/cashreports.js"></script>
+<script src="/static/js/tabs/accounts.js"></script>
+<script src="/static/js/tabs/audit.js"></script>
+<!-- Seed data + init -->
+<script src="/static/js/seed.js"></script>
+<script src="/static/js/init.js"></script>
+</body>
+</html>

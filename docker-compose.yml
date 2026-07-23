@@ -1,0 +1,22 @@
+services:
+  erp:
+    build: .
+    ports:
+      - "${PORT:-5000}:5000"
+    volumes:
+      - erp_data:/app/data
+    environment:
+      - ERP_SECRET_KEY=${ERP_SECRET_KEY:-auto-generated-at-first-run}
+      - ERP_ADMIN_PASSWORD=${ERP_ADMIN_PASSWORD}
+      - PORT=${PORT:-5000}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  erp_data:
+    driver: local

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "u-admin",
+    "employeeId": null,
+    "displayName": "Анатолий Андреевич",
+    "login": "anatoliy",
+    "passwordHash": "scrypt:32768:8:1$pJZcAHqo4nXX1klI$e9c7fb7be2e638d132636f20a8eb49e7a42146503b694d87cb6a2b94a3ae1f8c129cb44eeb3f58bd2fc553269fb142f194500faaf9c06e58d918ff5b940ff1cf",
+    "isAdmin": true,
+    "active": true,
+    "role": "director",
+    "allowedTabs": [
+      "dashboard",
+      "structure",
+      "employees",
+      "schedule",
+      "tasks",
+      "retail",
+      "wholesale",
+      "receivables",
+      "payroll",
+      "reports",
+      "accounts",
+      "audit"
+    ],
+    "cityId": null,
+    "pointId": null,
+    "pointIds": [],
+    "permissions": [
+      "data.manage",
+      "schedule.manage",
+      "tasks.create",
+      "tasks.manage",
+      "tasks.status",
+      "sales.manage",
+      "clients.manage",
+      "finance.manage",
+      "reports.view",
+      "users.manage",
+      "audit.view"
+    ]
+  },
+  {
+    "id": "u-7dd92ea708",
+    "employeeId": null,
+    "displayName": "Тестовый Директор Города",
+    "login": "test_citydir",
+    "passwordHash": "scrypt:32768:8:1$xWHOS0ndl6kFKeNc$db3cb09fb349d9f11c49a7670025a6c67b317377a4e94df3e1af670df2d03a509d93d61b96f9fc5b5f6b476832626b72ccd366460e5ca7ae7c4148e6a58ab0f1",
+    "isAdmin": false,
+    "active": true,
+    "role": "citydir",
+    "allowedTabs": [
+      "dashboard",
+      "structure",
+      "employees",
+      "schedule",
+      "tasks",
+      "retail",
+      "wholesale",
+      "receivables",
+      "payroll",
+      "reports"
+    ],
+    "cityId": "c-barnaul",
+    "cityIds": [
+      "c-barnaul",
+      "c-ekb"
+    ],
+    "pointId": null,
+    "pointIds": [],
+    "permissions": [
+      "schedule.manage",
+      "tasks.create",
+      "tasks.manage",
+      "tasks.status",
+      "sales.manage",
+      "clients.manage",
+      "finance.manage",
+      "reports.view"
+    ]
+  },
+  {
+    "id": "u-ace4f996ab",
+    "employeeId": null,
+    "displayName": "Тест Два",
+    "login": "test_two",
+    "passwordHash": "scrypt:32768:8:1$yGKu4VZqaCLwWNku$d3d4b8b62e17c7bcfbd4af19ca025057b31ceb4beda95fe4e1d4a4cb76e186ae678ea8938b0bcbd05327b68d2d94b1116e25484161e348712790ea8831d08387",
+    "isAdmin": false,
+    "active": true,
+    "role": "director",
+    "allowedTabs": [
+      "dashboard",
+      "schedule",
+      "tasks",
+      "retail"
+    ],
+    "cityId": null,
+    "cityIds": [],
+    "pointId": null,
+    "pointIds": [],
+    "permissions": [
+      "tasks.status"
+    ]
+  },
+  {
+    "id": "u-0a482f558e",
+    "employeeId": "e-egor",
+    "displayName": "Егор Павлович",
+    "login": "egorpawlovich",
+    "passwordHash": "scrypt:32768:8:1$mQ6QTljR15PWhmGC$b1b12ed01c0a8e24dbcd3e16a112a81d1807f4bbf1890476e16e633944d8347938d56482139dd057f9c6e9cf94ea270293607fc952757266c64e98b1db2649df",
+    "isAdmin": false,
+    "active": true,
+    "role": "retailhead",
+    "allowedTabs": [
+      "dashboard",
+      "employees",
+      "schedule",
+      "tasks",
+      "retail",
+      "cashreports"
+    ],
+    "cityId": "c-barnaul",
+    "cityIds": [
+      "c-barnaul"
+    ],
+    "pointId": null,
+    "pointIds": [
+      "p-gora",
+      "p-dvorik"
+    ],
+    "permissions": [
+      "schedule.manage",
+      "tasks.create",
+      "tasks.manage",
+      "tasks.status",
+      "sales.manage",
+      "reports.view"
+    ]
+  }
+]

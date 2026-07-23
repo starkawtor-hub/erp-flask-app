@@ -1,0 +1,3513 @@
+{
+  "cashReportStatus": {
+    "p-dvorik__2026-05-08": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-05-16": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-05-18": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-05-24": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-05-25": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-06-01": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-06-08": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-06-09": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-06-15": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-06-17": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-06-22": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-06-25": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-06-29": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-07-03": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-07-06": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-07-11": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-dvorik__2026-07-13": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-05-08": {
+      "closedAt": "2026-07-23T04:49:22.999Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-05-16": {
+      "closedAt": "2026-07-23T04:49:22.999Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-05-18": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-05-24": {
+      "closedAt": "2026-07-23T04:49:22.999Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-05-25": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-06-01": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-06-08": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-06-09": {
+      "closedAt": "2026-07-23T04:49:22.999Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-06-15": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-06-17": {
+      "closedAt": "2026-07-23T04:49:22.999Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-06-22": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-06-25": {
+      "closedAt": "2026-07-23T04:49:22.999Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-06-29": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-07-03": {
+      "closedAt": "2026-07-23T04:49:22.999Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-07-06": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-07-11": {
+      "closedAt": "2026-07-23T04:49:22.999Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-gora__2026-07-13": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-05-08": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-05-16": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-05-18": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-05-24": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-05-25": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-06-01": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-06-08": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-06-09": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-06-15": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-06-17": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-06-22": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-06-25": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-06-29": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-07-03": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-07-06": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-07-11": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-granat__2026-07-13": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-05-08": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-05-16": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-05-18": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-05-24": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-05-25": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-06-01": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-06-08": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-06-09": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-06-15": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-06-17": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-06-22": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-06-25": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-06-29": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-07-03": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-07-06": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-07-11": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-omsk1__2026-07-13": {
+      "closedAt": "2026-07-22T18:09:13.633Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-05-08": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-05-16": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-05-18": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-05-24": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-05-25": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-06-01": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-06-08": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-06-09": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-06-15": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-06-17": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-06-22": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-06-25": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-06-29": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-07-03": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-07-06": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-07-11": {
+      "closedAt": "2026-07-23T04:49:23.000Z",
+      "closedBy": "auto",
+      "status": "closed"
+    },
+    "p-vzlet__2026-07-13": {
+      "closedAt": "2026-07-22T18:09:13.632Z",
+      "closedBy": "auto",
+      "status": "closed"
+    }
+  },
+  "cashWithdrawals": [
+    {
+      "amount": 5000,
+      "comment": "на термопакеты",
+      "date": "2026-07-22",
+      "employeeId": "e-olga",
+      "id": "wd-0i9wzr9",
+      "pointId": "p-gora",
+      "weekStart": "2026-07-20"
+    }
+  ],
+  "cities": [
+    {
+      "id": "c-barnaul",
+      "name": "Барнаул"
+    },
+    {
+      "id": "c-ekb",
+      "name": "Екатеринбург"
+    },
+    {
+      "id": "c-omsk",
+      "name": "Омск"
+    }
+  ],
+  "clients": [
+    {
+      "acquiredDate": "2026-06-11",
+      "acquiredManagerId": "e-horiki",
+      "activityLog": [
+        {
+          "date": "2026-07-11",
+          "managerId": "e-horiki",
+          "text": "Звонок, обсудили новую поставку"
+        }
+      ],
+      "archived": false,
+      "assortment": "Полуфабрикаты, соусы, специи",
+      "cityId": "c-barnaul",
+      "contactName": "Ирина, закупщик",
+      "email": "zakup@restplus.ru",
+      "id": "cl-restplus",
+      "managerId": "e-horiki",
+      "name": "Ресторан «Плюс»",
+      "phone": "+7 900 000-11-22",
+      "segment": "HoReCa"
+    },
+    {
+      "acquiredDate": "2026-03-23",
+      "acquiredManagerId": "e-horiki",
+      "activityLog": [],
+      "archived": false,
+      "assortment": "Бакалея, напитки",
+      "cityId": "c-barnaul",
+      "contactName": "Сергей, директор",
+      "email": "info@market5.ru",
+      "id": "cl-market5",
+      "managerId": "e-horiki",
+      "name": "Магазин №5",
+      "phone": "+7 900 000-33-44",
+      "segment": "Розница"
+    },
+    {
+      "acquiredDate": "2026-07-06",
+      "acquiredManagerId": "e-andrey",
+      "activityLog": [],
+      "archived": false,
+      "assortment": "Кофе, десерты, упаковка",
+      "cityId": "c-ekb",
+      "contactName": "Мария, управляющий",
+      "email": "ooo.uyut@mail.ru",
+      "id": "cl-cafe-ekb",
+      "managerId": "e-andrey",
+      "name": "Кофейня «Уют»",
+      "phone": "+7 900 000-55-66",
+      "segment": "HoReCa"
+    }
+  ],
+  "employees": [
+    {
+      "cityId": "c-barnaul",
+      "cityIds": [
+        "c-barnaul"
+      ],
+      "email": "olga@company.ru",
+      "empLogin": null,
+      "firstName": "Ольга",
+      "hireDate": null,
+      "id": "e-olga",
+      "name": "Ольга",
+      "patronymic": "",
+      "phone": "+7 900 100-01-01",
+      "pointId": "p-gora",
+      "pointIds": [
+        "p-gora"
+      ],
+      "rate": 3000,
+      "rateType": "shift",
+      "role": "Продавец",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-barnaul",
+      "cityIds": [
+        "c-barnaul"
+      ],
+      "email": "tatiana@company.ru",
+      "empLogin": null,
+      "firstName": "Татьяна",
+      "hireDate": null,
+      "id": "e-tatiana",
+      "name": "Татьяна",
+      "patronymic": "",
+      "phone": "+7 900 100-02-02",
+      "pointId": "p-vzlet",
+      "pointIds": [
+        "p-vzlet"
+      ],
+      "rate": 2500,
+      "rateType": "shift",
+      "role": "Продавец",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-barnaul",
+      "cityIds": [
+        "c-barnaul"
+      ],
+      "email": "oksana@company.ru",
+      "empLogin": null,
+      "firstName": "Оксана",
+      "hireDate": null,
+      "id": "e-oksana",
+      "name": "Оксана",
+      "patronymic": "",
+      "phone": "+7 900 100-03-03",
+      "pointId": "p-vzlet",
+      "pointIds": [
+        "p-vzlet"
+      ],
+      "rate": 2500,
+      "rateType": "shift",
+      "role": "Продавец",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-barnaul",
+      "cityIds": [
+        "c-barnaul"
+      ],
+      "email": "denis@company.ru",
+      "empLogin": null,
+      "firstName": "Денис",
+      "hireDate": null,
+      "id": "e-denis",
+      "name": "Денис",
+      "patronymic": "",
+      "phone": "+7 900 100-04-04",
+      "pointId": "p-gora",
+      "pointIds": [
+        "p-gora",
+        "p-dvorik"
+      ],
+      "rate": 3000,
+      "rateType": "shift",
+      "role": "Продавец",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-barnaul",
+      "cityIds": [
+        "c-barnaul"
+      ],
+      "email": "olga.s@company.ru",
+      "empLogin": null,
+      "firstName": "Ольга Сергеевна",
+      "hireDate": null,
+      "id": "e-olgas",
+      "name": "Ольга Сергеевна",
+      "patronymic": "",
+      "phone": "+7 900 100-05-05",
+      "pointId": "p-dvorik",
+      "pointIds": [
+        "p-dvorik"
+      ],
+      "rate": 3000,
+      "rateType": "shift",
+      "role": "Продавец",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-barnaul",
+      "cityIds": [
+        "c-barnaul"
+      ],
+      "email": "egor@company.ru",
+      "empLogin": null,
+      "firstName": "Егор",
+      "hireDate": null,
+      "id": "e-egor",
+      "name": "Егор",
+      "patronymic": "",
+      "phone": "+7 900 100-06-06",
+      "pointId": null,
+      "pointIds": [],
+      "rate": 60000,
+      "rateType": "salary",
+      "role": "Старший розницы",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-barnaul",
+      "cityIds": [
+        "c-barnaul"
+      ],
+      "email": "horiki@company.ru",
+      "empLogin": null,
+      "firstName": "Хорики",
+      "hireDate": null,
+      "id": "e-horiki",
+      "name": "Хорики",
+      "patronymic": "",
+      "phone": "+7 900 100-07-07",
+      "pointId": null,
+      "pointIds": [],
+      "rate": 50000,
+      "rateType": "salary",
+      "role": "Менеджер опта",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-ekb",
+      "cityIds": [
+        "c-ekb"
+      ],
+      "email": "andrey@company.ru",
+      "empLogin": null,
+      "firstName": "Андрей",
+      "hireDate": null,
+      "id": "e-andrey",
+      "name": "Андрей",
+      "patronymic": "",
+      "phone": "+7 900 100-08-08",
+      "pointId": null,
+      "pointIds": [],
+      "rate": 100000,
+      "rateType": "salary",
+      "role": "Директор города",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-ekb",
+      "cityIds": [
+        "c-ekb"
+      ],
+      "email": "natalia@company.ru",
+      "empLogin": null,
+      "firstName": "Наталья",
+      "hireDate": null,
+      "id": "e-natalia",
+      "name": "Наталья",
+      "patronymic": "",
+      "phone": "+7 900 100-09-09",
+      "pointId": "p-granat",
+      "pointIds": [
+        "p-granat"
+      ],
+      "rate": 2500,
+      "rateType": "shift",
+      "role": "Продавец",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-omsk",
+      "cityIds": [
+        "c-omsk"
+      ],
+      "email": "dmitry@company.ru",
+      "empLogin": null,
+      "firstName": "Дмитрий",
+      "hireDate": null,
+      "id": "e-dmitry",
+      "name": "Дмитрий",
+      "patronymic": "",
+      "phone": "+7 900 100-10-10",
+      "pointId": null,
+      "pointIds": [],
+      "rate": 100000,
+      "rateType": "salary",
+      "role": "Директор города",
+      "status": "active",
+      "surname": ""
+    },
+    {
+      "cityId": "c-barnaul",
+      "cityIds": [
+        "c-barnaul"
+      ],
+      "email": "",
+      "empLogin": null,
+      "firstName": "Полина",
+      "hireDate": null,
+      "id": "e-ak9k6w6",
+      "name": "Полина",
+      "patronymic": "",
+      "phone": "89833445555",
+      "pointId": "p-dvorik",
+      "pointIds": [
+        "p-dvorik"
+      ],
+      "rate": 3000,
+      "rateType": "shift",
+      "role": "Продавец",
+      "status": "active",
+      "surname": ""
+    }
+  ],
+  "notifications": [],
+  "payrollAdjustments": {
+    "e-olgas__2026-07": {
+      "manualBonus": 4000
+    }
+  },
+  "payrollSnapshots": {},
+  "points": [
+    {
+      "archived": false,
+      "cityId": "c-barnaul",
+      "code": "Г",
+      "id": "p-gora",
+      "name": "Гора",
+      "type": "retail"
+    },
+    {
+      "archived": false,
+      "cityId": "c-barnaul",
+      "code": "ВЗ",
+      "id": "p-vzlet",
+      "name": "Взлетная",
+      "type": "retail"
+    },
+    {
+      "archived": false,
+      "cityId": "c-barnaul",
+      "code": "Д",
+      "id": "p-dvorik",
+      "name": "Дворик",
+      "type": "retail"
+    },
+    {
+      "archived": false,
+      "cityId": "c-ekb",
+      "code": "ГР",
+      "id": "p-granat",
+      "name": "Гранат",
+      "type": "retail"
+    },
+    {
+      "archived": false,
+      "cityId": "c-omsk",
+      "code": "Т",
+      "id": "p-omsk1",
+      "name": "Точка 1",
+      "type": "retail"
+    }
+  ],
+  "receivables": [
+    {
+      "amount": 180000,
+      "clientId": "cl-restplus",
+      "comment": "Обещали оплатить на этой неделе",
+      "dueDate": "2026-07-19",
+      "id": "rec-cubqdkd",
+      "managerId": "e-horiki",
+      "status": "Просрочена"
+    },
+    {
+      "amount": 65000,
+      "clientId": "cl-market5",
+      "comment": "",
+      "dueDate": "2026-07-24",
+      "id": "rec-ze7miha",
+      "managerId": "e-horiki",
+      "status": "В работе"
+    }
+  ],
+  "retailPlans": [
+    {
+      "bonus1": 5,
+      "bonus2": 10,
+      "bonus3": 15,
+      "id": "rp-te5meg8",
+      "month": "2026-07",
+      "plan1": 2000009,
+      "plan2": 1500000,
+      "plan3": 1800000,
+      "pointId": "p-gora"
+    },
+    {
+      "bonus1": 4,
+      "bonus2": 8,
+      "bonus3": 12,
+      "id": "rp-62sx7h8",
+      "month": "2026-07",
+      "plan1": 1500000,
+      "plan2": 1800000,
+      "plan3": 2100000,
+      "pointId": "p-vzlet"
+    },
+    {
+      "bonus1": 5,
+      "bonus2": 9,
+      "bonus3": 14,
+      "id": "rp-n67dlpb",
+      "month": "2026-07",
+      "plan1": 1000000,
+      "plan2": 1300000,
+      "plan3": 1600000,
+      "pointId": "p-dvorik"
+    },
+    {
+      "bonus1": 5,
+      "bonus2": 9,
+      "bonus3": 13,
+      "id": "rp-dfjlp18",
+      "month": "2026-07",
+      "plan1": 900000,
+      "plan2": 1150000,
+      "plan3": 1400000,
+      "pointId": "p-granat"
+    },
+    {
+      "bonus1": 5,
+      "bonus2": 9,
+      "bonus3": 13,
+      "id": "rp-dbum1y0",
+      "month": "2026-07",
+      "plan1": 800000,
+      "plan2": 1000000,
+      "plan3": 1250000,
+      "pointId": "p-omsk1"
+    }
+  ],
+  "retailSales": [
+    {
+      "amount": 50276,
+      "cash": 50276,
+      "comment": "",
+      "date": "2026-07-01",
+      "employeeId": "e-olga",
+      "id": "rs-k0os2ec",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 55181,
+      "cash": 55181,
+      "comment": "",
+      "date": "2026-07-02",
+      "employeeId": "e-olga",
+      "id": "rs-0fq6lpe",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 62194,
+      "cash": 62194,
+      "comment": "",
+      "date": "2026-07-03",
+      "employeeId": "e-olga",
+      "id": "rs-opr2d1e",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 54507,
+      "cash": 54507,
+      "comment": "",
+      "date": "2026-07-04",
+      "employeeId": "e-olga",
+      "id": "rs-wiju0b9",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 48763,
+      "cash": 48763,
+      "comment": "",
+      "date": "2026-07-05",
+      "employeeId": "e-olga",
+      "id": "rs-g5d0na9",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 57381,
+      "cash": 57381,
+      "comment": "",
+      "date": "2026-07-06",
+      "employeeId": "e-olga",
+      "id": "rs-fo7knbw",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 60178,
+      "cash": 60178,
+      "comment": "",
+      "date": "2026-07-07",
+      "employeeId": "e-olga",
+      "id": "rs-zjapvmf",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 49708,
+      "cash": 49708,
+      "comment": "",
+      "date": "2026-07-08",
+      "employeeId": "e-olga",
+      "id": "rs-p0t4hvm",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 44076,
+      "cash": 44076,
+      "comment": "",
+      "date": "2026-07-09",
+      "employeeId": "e-olga",
+      "id": "rs-4tpnxoa",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 55095,
+      "cash": 55095,
+      "comment": "",
+      "date": "2026-07-10",
+      "employeeId": "e-olga",
+      "id": "rs-7n4ezhy",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 56998,
+      "cash": 56998,
+      "comment": "",
+      "date": "2026-07-11",
+      "employeeId": "e-olga",
+      "id": "rs-u0qrdol",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 54779,
+      "cash": 54779,
+      "comment": "",
+      "date": "2026-07-12",
+      "employeeId": "e-olga",
+      "id": "rs-kihr9od",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 63123,
+      "cash": 63123,
+      "comment": "",
+      "date": "2026-07-13",
+      "employeeId": "e-olga",
+      "id": "rs-f7r6m8a",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 54548,
+      "cash": 54548,
+      "comment": "",
+      "date": "2026-07-14",
+      "employeeId": "e-olga",
+      "id": "rs-d02b3kh",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 58643,
+      "cash": 58643,
+      "comment": "",
+      "date": "2026-07-15",
+      "employeeId": "e-olga",
+      "id": "rs-tp9q4af",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 61255,
+      "cash": 61255,
+      "comment": "",
+      "date": "2026-07-16",
+      "employeeId": "e-olga",
+      "id": "rs-oqfence",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 51335,
+      "cash": 51335,
+      "comment": "",
+      "date": "2026-07-17",
+      "employeeId": "e-olga",
+      "id": "rs-iorrbh3",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 48471,
+      "cash": 48471,
+      "comment": "",
+      "date": "2026-07-18",
+      "employeeId": "e-olga",
+      "id": "rs-6u6yxrk",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 52880,
+      "cash": 52880,
+      "comment": "",
+      "date": "2026-07-19",
+      "employeeId": "e-olga",
+      "id": "rs-0m0f9il",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 53983,
+      "cash": 53983,
+      "comment": "",
+      "date": "2026-07-20",
+      "employeeId": "e-olga",
+      "id": "rs-1bnnba6",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 40626,
+      "cash": 40626,
+      "comment": "",
+      "date": "2026-07-21",
+      "employeeId": "e-olga",
+      "id": "rs-d8yikbg",
+      "noncash": 0,
+      "pointId": "p-gora",
+      "receiptCount": 0
+    },
+    {
+      "amount": 50942,
+      "cash": 50942,
+      "comment": "",
+      "date": "2026-07-01",
+      "employeeId": "e-tatiana",
+      "id": "rs-mugw4ol",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 51687,
+      "cash": 51687,
+      "comment": "",
+      "date": "2026-07-02",
+      "employeeId": "e-tatiana",
+      "id": "rs-iu248nj",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 50586,
+      "cash": 50586,
+      "comment": "",
+      "date": "2026-07-03",
+      "employeeId": "e-tatiana",
+      "id": "rs-kjc33e5",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 45677,
+      "cash": 45677,
+      "comment": "",
+      "date": "2026-07-04",
+      "employeeId": "e-tatiana",
+      "id": "rs-m3u9sdc",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 45697,
+      "cash": 45697,
+      "comment": "",
+      "date": "2026-07-05",
+      "employeeId": "e-tatiana",
+      "id": "rs-tq6imk1",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 50631,
+      "cash": 50631,
+      "comment": "",
+      "date": "2026-07-06",
+      "employeeId": "e-tatiana",
+      "id": "rs-g0eu4dm",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 58744,
+      "cash": 58744,
+      "comment": "",
+      "date": "2026-07-07",
+      "employeeId": "e-tatiana",
+      "id": "rs-qpjdsr8",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 39297,
+      "cash": 39297,
+      "comment": "",
+      "date": "2026-07-08",
+      "employeeId": "e-tatiana",
+      "id": "rs-t73v1aq",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 53146,
+      "cash": 53146,
+      "comment": "",
+      "date": "2026-07-09",
+      "employeeId": "e-tatiana",
+      "id": "rs-vx5yj6t",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 42914,
+      "cash": 42914,
+      "comment": "",
+      "date": "2026-07-10",
+      "employeeId": "e-tatiana",
+      "id": "rs-3j2xcq1",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 49779,
+      "cash": 49779,
+      "comment": "",
+      "date": "2026-07-11",
+      "employeeId": "e-tatiana",
+      "id": "rs-g8vghov",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 45508,
+      "cash": 45508,
+      "comment": "",
+      "date": "2026-07-12",
+      "employeeId": "e-tatiana",
+      "id": "rs-os4bmip",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 58692,
+      "cash": 58692,
+      "comment": "",
+      "date": "2026-07-13",
+      "employeeId": "e-tatiana",
+      "id": "rs-deuwkqy",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 48518,
+      "cash": 48518,
+      "comment": "",
+      "date": "2026-07-14",
+      "employeeId": "e-tatiana",
+      "id": "rs-y0lmzl0",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 53187,
+      "cash": 53187,
+      "comment": "",
+      "date": "2026-07-15",
+      "employeeId": "e-tatiana",
+      "id": "rs-jgw5rub",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 48374,
+      "cash": 48374,
+      "comment": "",
+      "date": "2026-07-16",
+      "employeeId": "e-tatiana",
+      "id": "rs-kpfa5m2",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 53540,
+      "cash": 53540,
+      "comment": "",
+      "date": "2026-07-17",
+      "employeeId": "e-tatiana",
+      "id": "rs-vp1yw4e",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 40031,
+      "cash": 40031,
+      "comment": "",
+      "date": "2026-07-18",
+      "employeeId": "e-tatiana",
+      "id": "rs-4jbm2m6",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 56790,
+      "cash": 56790,
+      "comment": "",
+      "date": "2026-07-19",
+      "employeeId": "e-tatiana",
+      "id": "rs-u8npc44",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 42381,
+      "cash": 42381,
+      "comment": "",
+      "date": "2026-07-20",
+      "employeeId": "e-tatiana",
+      "id": "rs-9qo0iui",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 42879,
+      "cash": 42879,
+      "comment": "",
+      "date": "2026-07-21",
+      "employeeId": "e-tatiana",
+      "id": "rs-pdubzc7",
+      "noncash": 0,
+      "pointId": "p-vzlet",
+      "receiptCount": 0
+    },
+    {
+      "amount": 50656,
+      "cash": 50656,
+      "comment": "",
+      "date": "2026-07-01",
+      "employeeId": "e-denis",
+      "id": "rs-hvs0n5u",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 37881,
+      "cash": 37881,
+      "comment": "",
+      "date": "2026-07-02",
+      "employeeId": "e-denis",
+      "id": "rs-r2tmpzz",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 36388,
+      "cash": 36388,
+      "comment": "",
+      "date": "2026-07-03",
+      "employeeId": "e-denis",
+      "id": "rs-cn5haq7",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 34952,
+      "cash": 34952,
+      "comment": "",
+      "date": "2026-07-04",
+      "employeeId": "e-denis",
+      "id": "rs-pxv84d6",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 39507,
+      "cash": 39507,
+      "comment": "",
+      "date": "2026-07-05",
+      "employeeId": "e-denis",
+      "id": "rs-ro5mv4c",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 39304,
+      "cash": 39304,
+      "comment": "",
+      "date": "2026-07-06",
+      "employeeId": "e-denis",
+      "id": "rs-7l2ohcp",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 40049,
+      "cash": 40049,
+      "comment": "",
+      "date": "2026-07-07",
+      "employeeId": "e-denis",
+      "id": "rs-j1byhz9",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 40221,
+      "cash": 40221,
+      "comment": "",
+      "date": "2026-07-08",
+      "employeeId": "e-denis",
+      "id": "rs-ijdkj70",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 42299,
+      "cash": 42299,
+      "comment": "",
+      "date": "2026-07-09",
+      "employeeId": "e-denis",
+      "id": "rs-tw0tmdp",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 47525,
+      "cash": 47525,
+      "comment": "",
+      "date": "2026-07-10",
+      "employeeId": "e-denis",
+      "id": "rs-lz7sq2q",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 44747,
+      "cash": 44747,
+      "comment": "",
+      "date": "2026-07-11",
+      "employeeId": "e-denis",
+      "id": "rs-b26hbfb",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 36871,
+      "cash": 36871,
+      "comment": "",
+      "date": "2026-07-12",
+      "employeeId": "e-denis",
+      "id": "rs-nmv2mar",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 43871,
+      "cash": 43871,
+      "comment": "",
+      "date": "2026-07-13",
+      "employeeId": "e-denis",
+      "id": "rs-feamrjo",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 50215,
+      "cash": 50215,
+      "comment": "",
+      "date": "2026-07-14",
+      "employeeId": "e-denis",
+      "id": "rs-imni7rp",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 38119,
+      "cash": 38119,
+      "comment": "",
+      "date": "2026-07-15",
+      "employeeId": "e-denis",
+      "id": "rs-4tm8bls",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 48251,
+      "cash": 48251,
+      "comment": "",
+      "date": "2026-07-16",
+      "employeeId": "e-denis",
+      "id": "rs-gf8qegl",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 42579,
+      "cash": 42579,
+      "comment": "",
+      "date": "2026-07-17",
+      "employeeId": "e-denis",
+      "id": "rs-10wzgrc",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 47375,
+      "cash": 47375,
+      "comment": "",
+      "date": "2026-07-18",
+      "employeeId": "e-denis",
+      "id": "rs-3oie40e",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 51014,
+      "cash": 51014,
+      "comment": "",
+      "date": "2026-07-19",
+      "employeeId": "e-denis",
+      "id": "rs-w3onqqb",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 35845,
+      "cash": 35845,
+      "comment": "",
+      "date": "2026-07-20",
+      "employeeId": "e-denis",
+      "id": "rs-tltc9qv",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 69331,
+      "cash": 69331,
+      "comment": "",
+      "date": "2026-07-21",
+      "employeeId": "e-denis",
+      "id": "rs-lonwuns",
+      "noncash": 0,
+      "pointId": "p-dvorik",
+      "receiptCount": 0
+    },
+    {
+      "amount": 27267,
+      "cash": 27267,
+      "comment": "",
+      "date": "2026-07-01",
+      "employeeId": "e-natalia",
+      "id": "rs-tmww82d",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 34750,
+      "cash": 34750,
+      "comment": "",
+      "date": "2026-07-02",
+      "employeeId": "e-natalia",
+      "id": "rs-9mg9tmw",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 38014,
+      "cash": 38014,
+      "comment": "",
+      "date": "2026-07-03",
+      "employeeId": "e-natalia",
+      "id": "rs-t71r2pi",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 26210,
+      "cash": 26210,
+      "comment": "",
+      "date": "2026-07-04",
+      "employeeId": "e-natalia",
+      "id": "rs-jwwv5h4",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 31680,
+      "cash": 31680,
+      "comment": "",
+      "date": "2026-07-05",
+      "employeeId": "e-natalia",
+      "id": "rs-qk943j1",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 26211,
+      "cash": 26211,
+      "comment": "",
+      "date": "2026-07-06",
+      "employeeId": "e-natalia",
+      "id": "rs-ouagl9d",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 30472,
+      "cash": 30472,
+      "comment": "",
+      "date": "2026-07-07",
+      "employeeId": "e-natalia",
+      "id": "rs-1kb0b54",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 32038,
+      "cash": 32038,
+      "comment": "",
+      "date": "2026-07-08",
+      "employeeId": "e-natalia",
+      "id": "rs-g0bc23q",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 38594,
+      "cash": 38594,
+      "comment": "",
+      "date": "2026-07-09",
+      "employeeId": "e-natalia",
+      "id": "rs-sjk5fv2",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 32555,
+      "cash": 32555,
+      "comment": "",
+      "date": "2026-07-10",
+      "employeeId": "e-natalia",
+      "id": "rs-k8l4w58",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 28075,
+      "cash": 28075,
+      "comment": "",
+      "date": "2026-07-11",
+      "employeeId": "e-natalia",
+      "id": "rs-21ya860",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 31887,
+      "cash": 31887,
+      "comment": "",
+      "date": "2026-07-12",
+      "employeeId": "e-natalia",
+      "id": "rs-ryukdie",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 36336,
+      "cash": 36336,
+      "comment": "",
+      "date": "2026-07-13",
+      "employeeId": "e-natalia",
+      "id": "rs-dz2zydp",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 31933,
+      "cash": 31933,
+      "comment": "",
+      "date": "2026-07-14",
+      "employeeId": "e-natalia",
+      "id": "rs-0pzhoon",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 32264,
+      "cash": 32264,
+      "comment": "",
+      "date": "2026-07-15",
+      "employeeId": "e-natalia",
+      "id": "rs-0602cqu",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 26438,
+      "cash": 26438,
+      "comment": "",
+      "date": "2026-07-16",
+      "employeeId": "e-natalia",
+      "id": "rs-43i048y",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 38913,
+      "cash": 38913,
+      "comment": "",
+      "date": "2026-07-17",
+      "employeeId": "e-natalia",
+      "id": "rs-6vosp6h",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 26160,
+      "cash": 26160,
+      "comment": "",
+      "date": "2026-07-18",
+      "employeeId": "e-natalia",
+      "id": "rs-l3p5qnd",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 35839,
+      "cash": 35839,
+      "comment": "",
+      "date": "2026-07-19",
+      "employeeId": "e-natalia",
+      "id": "rs-bq7dzku",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 27722,
+      "cash": 27722,
+      "comment": "",
+      "date": "2026-07-20",
+      "employeeId": "e-natalia",
+      "id": "rs-ukg1dnd",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 52642,
+      "cash": 52642,
+      "comment": "",
+      "date": "2026-07-21",
+      "employeeId": "e-natalia",
+      "id": "rs-iy2et00",
+      "noncash": 0,
+      "pointId": "p-granat",
+      "receiptCount": 0
+    },
+    {
+      "amount": 25637,
+      "cash": 25637,
+      "comment": "",
+      "date": "2026-07-01",
+      "employeeId": null,
+      "id": "rs-0luzhiv",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 23451,
+      "cash": 23451,
+      "comment": "",
+      "date": "2026-07-02",
+      "employeeId": null,
+      "id": "rs-0u65ngn",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 27438,
+      "cash": 27438,
+      "comment": "",
+      "date": "2026-07-03",
+      "employeeId": null,
+      "id": "rs-flw7r03",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 27879,
+      "cash": 27879,
+      "comment": "",
+      "date": "2026-07-04",
+      "employeeId": null,
+      "id": "rs-94uo2z8",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 27527,
+      "cash": 27527,
+      "comment": "",
+      "date": "2026-07-05",
+      "employeeId": null,
+      "id": "rs-g34pc2j",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 24601,
+      "cash": 24601,
+      "comment": "",
+      "date": "2026-07-06",
+      "employeeId": null,
+      "id": "rs-thg4nrp",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 20706,
+      "cash": 20706,
+      "comment": "",
+      "date": "2026-07-07",
+      "employeeId": null,
+      "id": "rs-rxsb5ra",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 26287,
+      "cash": 26287,
+      "comment": "",
+      "date": "2026-07-08",
+      "employeeId": null,
+      "id": "rs-mzeaanl",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 23362,
+      "cash": 23362,
+      "comment": "",
+      "date": "2026-07-09",
+      "employeeId": null,
+      "id": "rs-z0acy0p",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 27404,
+      "cash": 27404,
+      "comment": "",
+      "date": "2026-07-10",
+      "employeeId": null,
+      "id": "rs-g6aprlf",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 25431,
+      "cash": 25431,
+      "comment": "",
+      "date": "2026-07-11",
+      "employeeId": null,
+      "id": "rs-3fvro7e",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 22211,
+      "cash": 22211,
+      "comment": "",
+      "date": "2026-07-12",
+      "employeeId": null,
+      "id": "rs-0oq9f3j",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 26201,
+      "cash": 26201,
+      "comment": "",
+      "date": "2026-07-13",
+      "employeeId": null,
+      "id": "rs-fc52d4i",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 29871,
+      "cash": 29871,
+      "comment": "",
+      "date": "2026-07-14",
+      "employeeId": null,
+      "id": "rs-ueodj87",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 25180,
+      "cash": 25180,
+      "comment": "",
+      "date": "2026-07-15",
+      "employeeId": null,
+      "id": "rs-lphhmpz",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 24388,
+      "cash": 24388,
+      "comment": "",
+      "date": "2026-07-16",
+      "employeeId": null,
+      "id": "rs-i017pes",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 26185,
+      "cash": 26185,
+      "comment": "",
+      "date": "2026-07-17",
+      "employeeId": null,
+      "id": "rs-oc5jk3m",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 24761,
+      "cash": 24761,
+      "comment": "",
+      "date": "2026-07-18",
+      "employeeId": null,
+      "id": "rs-lbl0ybn",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 21426,
+      "cash": 21426,
+      "comment": "",
+      "date": "2026-07-19",
+      "employeeId": null,
+      "id": "rs-9oeou4i",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 24555,
+      "cash": 24555,
+      "comment": "",
+      "date": "2026-07-20",
+      "employeeId": null,
+      "id": "rs-y5pvcw2",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    },
+    {
+      "amount": 27499,
+      "cash": 27499,
+      "comment": "",
+      "date": "2026-07-21",
+      "employeeId": null,
+      "id": "rs-bcyoq9v",
+      "noncash": 0,
+      "pointId": "p-omsk1",
+      "receiptCount": 0
+    }
+  ],
+  "shiftRates": {},
+  "shifts": [
+    {
+      "date": "2026-07-18",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-lv3nysk",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-18",
+      "employeeId": "e-natalia",
+      "end": "21:00",
+      "id": "sh-tdbfmsm",
+      "pointId": "p-granat",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-19",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-zgqr8ic",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-19",
+      "employeeId": "e-natalia",
+      "end": "21:00",
+      "id": "sh-pfy27km",
+      "pointId": "p-granat",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-20",
+      "employeeId": "e-olgas",
+      "end": "21:00",
+      "id": "sh-ru2ajz5",
+      "pointId": "",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-20",
+      "employeeId": "e-natalia",
+      "end": "21:00",
+      "id": "sh-ujnhhoo",
+      "pointId": "p-granat",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-21",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-czojv6i",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-21",
+      "employeeId": "e-natalia",
+      "end": "21:00",
+      "id": "sh-hle49qy",
+      "pointId": "p-granat",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-22",
+      "employeeId": "e-olgas",
+      "end": "21:00",
+      "id": "sh-q371bhm",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-22",
+      "employeeId": "e-natalia",
+      "end": "21:00",
+      "id": "sh-v7algla",
+      "pointId": "p-granat",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-23",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-9q2jp3s",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-23",
+      "employeeId": "e-natalia",
+      "end": "21:00",
+      "id": "sh-qr97402",
+      "pointId": "p-granat",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-24",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-337huh7",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-24",
+      "employeeId": "e-natalia",
+      "end": "21:00",
+      "id": "sh-akb0kyw",
+      "pointId": "p-granat",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-25",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-af0eiux",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-25",
+      "employeeId": "e-natalia",
+      "end": "21:00",
+      "id": "sh-cvtwrye",
+      "pointId": "p-granat",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-01",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-nstwkce",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-02",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-i2mdmip",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-03",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-adv5rbj",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Полдня"
+    },
+    {
+      "date": "2026-07-04",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-r9r8siq",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-05",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-meytgt7",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-06",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-go1j09v",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-07",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-c8tj3nj",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-08",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-e0w6xg6",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-09",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-mc9zr1n",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-10",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-oxs8pr9",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Полдня"
+    },
+    {
+      "date": "2026-07-11",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-mbybb5w",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-12",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-qbcb393",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-13",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-g0smmkv",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-14",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-1myan87",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-15",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-31fzu4j",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-16",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-8guw50a",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-17",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-coaaomb",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Полдня"
+    },
+    {
+      "date": "2026-07-18",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-rdgyizh",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-20",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-85z2jkn",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-22",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-ros7ec2",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-24",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-tgciuqo",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Полдня"
+    },
+    {
+      "date": "2026-07-26",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-76d85da",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-27",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-y3trnz5",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-28",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-6i0z54v",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-29",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-vu5l19j",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-30",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-4o1mkfv",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-31",
+      "employeeId": "e-denis",
+      "end": "21:00",
+      "id": "sh-5ap9tff",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Полдня"
+    },
+    {
+      "date": "2026-07-17",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-k8evveu",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-19",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-841ydc2",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-21",
+      "employeeId": "e-olgas",
+      "end": "21:00",
+      "id": "sh-kqwl2w3",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-23",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-whu4i9a",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-25",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-zns1vh5",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-26",
+      "employeeId": "e-olgas",
+      "end": "21:00",
+      "id": "sh-ge4qsst",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-27",
+      "employeeId": "e-olgas",
+      "end": "21:00",
+      "id": "sh-s2iiyjp",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-28",
+      "employeeId": "e-olgas",
+      "end": "21:00",
+      "id": "sh-9eku17k",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-29",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-nxwse9z",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-30",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-0r28fvq",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-31",
+      "employeeId": "e-olgas",
+      "end": "20:00",
+      "id": "sh-ug3bntb",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-01",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-vqzp05h",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-02",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-r1l3cs8",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-03",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-2coch8c",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-04",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-0dbl8qn",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-05",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-eht32r3",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-06",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-qe57x81",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-07",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-omu7xab",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-08",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-8egdasw",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-09",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-kw631zv",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-10",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-910i5cw",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-11",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-q618uuq",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-12",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-oah6abe",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-13",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-5b9c2vw",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-14",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-mvns4uq",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-15",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-1jhzxq0",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-16",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-oac5x1p",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-17",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-o501u9u",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-18",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-uiho91f",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-19",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-5t9zl55",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-20",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-5ojjhvn",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-21",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-cdwzjwp",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-22",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-p7f1w8d",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-23",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-krvjbg4",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-24",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-d2var5k",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-25",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-4fkoj7a",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-26",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-4561zpr",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-27",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-boaiova",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-28",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-g70ki5q",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-30",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-ftg927r",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-29",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-n4hxf0y",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-31",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-j3p99ym",
+      "pointId": "p-gora",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-01",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-o2zg1fy",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-02",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-417g0qg",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-03",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-7uo6b2j",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-04",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-pf97hhr",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-05",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-w6sbbtd",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-06",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-bkb6nok",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-07",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-uljghwv",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-08",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-5mb04r5",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-09",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-0qbxofd",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-10",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-xgrc9ix",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-11",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-us7o32c",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-12",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-2sa7vgw",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-13",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-lw39shw",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-14",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-ckrdz12",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-15",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-tp6eyst",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-16",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-f2y4lrv",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-17",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-4m8sgk7",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-18",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-593kos7",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-19",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-zmhv8ct",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-20",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-7lpcy19",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-21",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-kku9znc",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-22",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-6gxt3fy",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-23",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-2nuydp6",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-24",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-wgixwui",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-25",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-8yot82u",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-26",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-mhe6og4",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-27",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-x8rgzau",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-28",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-ll4bgfk",
+      "pointId": "p-dvorik",
+      "start": "09:00",
+      "status": "confirmed",
+      "type": "Рабочая смена"
+    },
+    {
+      "date": "2026-07-29",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-8n8vs5n",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-30",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-1iejlye",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-07-31",
+      "employeeId": "e-ak9k6w6",
+      "end": "21:00",
+      "id": "sh-xc0vsbi",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    },
+    {
+      "date": "2026-08-01",
+      "employeeId": "e-olga",
+      "end": "21:00",
+      "id": "sh-02037g1",
+      "pointId": "",
+      "start": "09:00",
+      "status": "planned",
+      "type": "Выходной"
+    }
+  ],
+  "tasks": [
+    {
+      "assigneeId": "e-olga",
+      "cityId": "c-barnaul",
+      "comment": "",
+      "due": "2026-07-20",
+      "id": "t-u1buuku",
+      "pointId": "p-gora",
+      "priority": "Средний",
+      "status": "Просрочена",
+      "title": "Проверить ценники на витрине"
+    },
+    {
+      "assigneeId": "e-tatiana",
+      "cityId": "c-barnaul",
+      "comment": "",
+      "due": "2026-07-21",
+      "id": "t-dtc4j3h",
+      "pointId": "p-vzlet",
+      "priority": "Высокий",
+      "status": "В работе",
+      "title": "Сдать отчет по кассе"
+    },
+    {
+      "assigneeId": "e-denis",
+      "cityId": "c-barnaul",
+      "comment": "",
+      "due": "2026-07-23",
+      "id": "t-mf9q50n",
+      "pointId": "p-dvorik",
+      "priority": "Средний",
+      "status": "Назначена",
+      "title": "Инвентаризация холодильников"
+    },
+    {
+      "assigneeId": "e-horiki",
+      "cityId": "c-barnaul",
+      "comment": "Обещали оплату",
+      "due": "2026-07-21",
+      "id": "t-ge4oegc",
+      "pointId": null,
+      "priority": "Высокий",
+      "status": "В работе",
+      "title": "Связаться с клиентом «Ресторан Плюс»"
+    },
+    {
+      "assigneeId": "e-egor",
+      "cityId": "c-barnaul",
+      "comment": "",
+      "due": "2026-07-26",
+      "id": "t-9znqwer",
+      "pointId": null,
+      "priority": "Высокий",
+      "status": "Запланирована",
+      "title": "Утвердить график на следующий месяц"
+    },
+    {
+      "assigneeIds": [
+        "e-olga",
+        "e-denis"
+      ],
+      "attachments": [],
+      "cityId": null,
+      "comment": "",
+      "createdAt": "2026-07-23T05:57:58.393Z",
+      "createdBy": "u-admin",
+      "due": "2026-07-30",
+      "dueFrom": null,
+      "id": "t-z3xf9i1",
+      "pointIds": [],
+      "priority": "Высокий",
+      "responsibleId": "e-egor",
+      "status": "Назначена",
+      "title": "инвентаризаци"
+    }
+  ],
+  "wholesalePayments": [
+    {
+      "amount": 324000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-restplus",
+      "comment": "",
+      "date": "2026-07-01",
+      "id": "wpay-ez0ldow",
+      "type": "Оплата"
+    },
+    {
+      "amount": 324000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-restplus",
+      "comment": "",
+      "date": "2026-07-04",
+      "id": "wpay-3ujbler",
+      "type": "Оплата"
+    },
+    {
+      "amount": 324000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-restplus",
+      "comment": "",
+      "date": "2026-07-07",
+      "id": "wpay-cufaffi",
+      "type": "Оплата"
+    },
+    {
+      "amount": 324000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-restplus",
+      "comment": "",
+      "date": "2026-07-10",
+      "id": "wpay-fyr1328",
+      "type": "Оплата"
+    },
+    {
+      "amount": 324000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-restplus",
+      "comment": "",
+      "date": "2026-07-13",
+      "id": "wpay-147ngty",
+      "type": "Оплата"
+    },
+    {
+      "amount": 324000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-restplus",
+      "comment": "",
+      "date": "2026-07-16",
+      "id": "wpay-vg01olm",
+      "type": "Оплата"
+    },
+    {
+      "amount": 324000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-restplus",
+      "comment": "",
+      "date": "2026-07-19",
+      "id": "wpay-elo0iff",
+      "type": "Оплата"
+    },
+    {
+      "amount": 216000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-market5",
+      "comment": "",
+      "date": "2026-07-01",
+      "id": "wpay-p14qaxs",
+      "type": "Оплата"
+    },
+    {
+      "amount": 216000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-market5",
+      "comment": "",
+      "date": "2026-07-04",
+      "id": "wpay-i2f8iux",
+      "type": "Оплата"
+    },
+    {
+      "amount": 216000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-market5",
+      "comment": "",
+      "date": "2026-07-07",
+      "id": "wpay-bq9bgxl",
+      "type": "Оплата"
+    },
+    {
+      "amount": 216000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-market5",
+      "comment": "",
+      "date": "2026-07-10",
+      "id": "wpay-97ve7v1",
+      "type": "Оплата"
+    },
+    {
+      "amount": 216000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-market5",
+      "comment": "",
+      "date": "2026-07-13",
+      "id": "wpay-7p6pydp",
+      "type": "Оплата"
+    },
+    {
+      "amount": 216000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-market5",
+      "comment": "",
+      "date": "2026-07-16",
+      "id": "wpay-0ju3yfr",
+      "type": "Оплата"
+    },
+    {
+      "amount": 216000,
+      "cityId": "c-barnaul",
+      "clientId": "cl-market5",
+      "comment": "",
+      "date": "2026-07-19",
+      "id": "wpay-wyikuyz",
+      "type": "Оплата"
+    },
+    {
+      "amount": 210000,
+      "cityId": "c-ekb",
+      "clientId": "cl-cafe-ekb",
+      "comment": "",
+      "date": "2026-07-01",
+      "id": "wpay-7psnnof",
+      "type": "Оплата"
+    },
+    {
+      "amount": 210000,
+      "cityId": "c-ekb",
+      "clientId": "cl-cafe-ekb",
+      "comment": "",
+      "date": "2026-07-04",
+      "id": "wpay-t6oc6gg",
+      "type": "Оплата"
+    },
+    {
+      "amount": 210000,
+      "cityId": "c-ekb",
+      "clientId": "cl-cafe-ekb",
+      "comment": "",
+      "date": "2026-07-07",
+      "id": "wpay-hsiasz1",
+      "type": "Оплата"
+    },
+    {
+      "amount": 210000,
+      "cityId": "c-ekb",
+      "clientId": "cl-cafe-ekb",
+      "comment": "",
+      "date": "2026-07-10",
+      "id": "wpay-sq99rtm",
+      "type": "Оплата"
+    },
+    {
+      "amount": 210000,
+      "cityId": "c-ekb",
+      "clientId": "cl-cafe-ekb",
+      "comment": "",
+      "date": "2026-07-13",
+      "id": "wpay-n71x99o",
+      "type": "Оплата"
+    },
+    {
+      "amount": 210000,
+      "cityId": "c-ekb",
+      "clientId": "cl-cafe-ekb",
+      "comment": "",
+      "date": "2026-07-16",
+      "id": "wpay-or84o3r",
+      "type": "Оплата"
+    },
+    {
+      "amount": 210000,
+      "cityId": "c-ekb",
+      "clientId": "cl-cafe-ekb",
+      "comment": "",
+      "date": "2026-07-19",
+      "id": "wpay-8k3lqc8",
+      "type": "Оплата"
+    }
+  ],
+  "wholesalePlans": [
+    {
+      "bonus1": 1,
+      "bonus2": 1.5,
+      "bonus3": 2,
+      "cityId": "c-barnaul",
+      "id": "wp-iw145dv",
+      "month": "2026-07",
+      "plan1": 3000000,
+      "plan2": 4000000,
+      "plan3": 5000000
+    },
+    {
+      "bonus1": 1,
+      "bonus2": 2,
+      "bonus3": 3,
+      "cityId": "c-ekb",
+      "id": "wp-ih9rr74",
+      "month": "2026-07",
+      "plan1": 1000000,
+      "plan2": 2000000,
+      "plan3": 4000000
+    },
+    {
+      "bonus1": 1,
+      "bonus2": 1.5,
+      "bonus3": 2,
+      "cityId": "c-omsk",
+      "id": "wp-cnftj8h",
+      "month": "2026-07",
+      "plan1": 2500000,
+      "plan2": 3500000,
+      "plan3": 4500000
+    }
+  ]
+}
